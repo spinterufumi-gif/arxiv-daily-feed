@@ -1,1039 +1,1082 @@
 {
-  "generatedAt": "2026-12-01T19:04:42.088745Z",
+  "generatedAt": "2026-12-03T00:17:54.733178Z",
   "source": "arXiv API via GitHub Actions",
   "query": "cat:cond-mat.mes-hall OR cat:cond-mat.mtrl-sci OR cat:cond-mat.str-el OR cat:cond-mat.supr-con OR cat:cond-mat.stat-mech OR cat:nlin.PS OR cat:physics.comp-ph",
   "maxResults": 50,
   "papers": [
     {
-      "arxivID": "2611.41900v1",
-      "title": "Kinetic and Clock Uncertainty Relations in General Non-Markovian Jump Dynamics",
+      "arxivID": "2612.02449v1",
+      "title": "Towards a quantum ruby lattice antiferromagnet",
       "authors": [
-        "Jiming Zheng",
-        "Zhiyue Lu"
+        "Pratyay Ghosh",
+        "Daniel Guterding",
+        "Akira Matsuo",
+        "Koichi Kindo",
+        "Taketo Nakatani",
+        "Chishiro Michioka",
+        "Harald O. Jeschke",
+        "Hiroaki Ueda"
       ],
-      "summary": "Accurate timekeeping underpins precision measurement and navigation and enables the temporal coordination of biological processes. At microscopic scales, time can be inferred from stochastic events, whose fluctuations impose fundamental limits on timing precision. In autonomous Markov jump processes, event order carries no additional timing information beyond transition counts when the boundary states are known. We show that memory can break this equivalence. We establish finite-time kinetic and clock uncertainty relations for jump processes with general history dependence. We identify three distinct classes of observation for time estimation and uncover a hierarchy of fundamental limits on clock precision. In an equilibrium molecular model with dynamic disorder, retaining event order eliminates the divergent contribution of slow rate fluctuations to the optimal timing variance. For thermally activated switching, this yields an exponential precision advantage over counting statistics alone. Our results establish the organization of stochastic events as a physical resource for timekeeping.",
-      "published": "2026-11-30T18:58:46Z",
-      "updated": "2026-11-30T18:58:46Z",
+      "summary": "The ruby lattice, an Archimedean tiling of triangles, squares, and hexagons, is predicted to host exotic phases such as quantum spin liquids, valence-bond crystals, and magnetization plateaus. Its topologically ordered phases have also made it prominent in the context of quantum computing. While some of us recently identified two chromium and iron fluorides as classical antiferromagnets on the ruby lattice, a quantum analogue has so far been missing. Here, we synthesize CsBaTi$_3$F$_{12}$, in which Ti$^{3+}$ ions with $S=1/2$ form a nearly perfect ruby lattice. Thermodynamic and high-field magnetization measurements show no signature of magnetic order down to 2 K. Using density functional theory based energy mapping, we find all nearest-neighbour couplings of the Heisenberg Hamiltonian to be antiferromagnetic. However, the distortions of the ruby lattice result in a Hamiltonian characterized by unusual spin chains of alternating squares and triangles. Using a combination of tensor network techniques we show that CsBaTi$_3$F$_{12}$ has a gapped ground state and features a sequence of quantum plateaus at 1/3 and 2/3 of the saturation magnetization.",
+      "published": "2026-12-01T18:59:33Z",
+      "updated": "2026-12-01T18:59:33Z",
       "categories": [
-        "cond-mat.stat-mech",
-        "physics.bio-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41900v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41900v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41898v1",
-      "title": "Event Order as a Resource for Time Estimation in Experimental Non-Markovian Dynamics",
-      "authors": [
-        "Jiming Zheng",
-        "Zhiyue Lu"
-      ],
-      "summary": "Biological timekeeping relies on physical signals that are often subject to substantial fluctuations. Counting random events is a natural way to measure time. In systems with memory, however, a larger event count may reflect either a longer elapsed time or a period of faster dynamics. Can event order help resolve this ambiguity? Guided by the kinetic and clock uncertainty relations for non-Markovian dynamics, we construct two clocks directly from experimental event records: one uses only event counts, while the other also retains event order. Once calibrated, neither clock requires access to event timestamps. In spontaneous retinal activity, the timing advantage of retaining event order persists across observation durations from 0.5 to 16 seconds in both wild-type and mutant mice. In two recordings from cultured neuronal networks, retaining event order reduces timing variance by 60 and 70 percent, respectively. We identify the recurrence of events on high-frequency electrodes as a major source of this improvement and interpret these signals as reflecting the activity of local neuronal populations. Our results demonstrate that memory encoded in event order is an experimentally accessible resource for improving the precision of stochastic clocks.",
-      "published": "2026-11-30T18:58:10Z",
-      "updated": "2026-11-30T18:58:10Z",
-      "categories": [
-        "cond-mat.stat-mech",
-        "physics.bio-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41898v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41898v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41876v1",
-      "title": "Discrete event-chain Monte Carlo algorithm",
-      "authors": [
-        "Hidemaro Suwa"
-      ],
-      "summary": "Event-chain Monte Carlo methods keep an active variable and a direction of motion across successive updates, but their constructions for particles and continuous spins rely on infinitesimal moves. We construct an event-chain algorithm for interacting discrete variables. The active variable changes by one step along an ordered set of states, activity is handed to a neighbor at a rate set by a prescribed bond current, and the direction reverses only to absorb the remaining rate imbalance, the residual. All rates follow from single-site conditional probabilities, and centering the bond current over the conditional law minimizes the mean reversal rate. Cumulative matching of residuals of opposite sign along a site order further turns reversals into longer-range handoffs. We compare the integrated autocorrelation time of the longest-wavelength structure factor with those of Metropolis, heat bath, irreversible Metropolized Gibbs, and Suwa-Todo samplers. The event chain lowers the size exponent of this time from about 2 to 0.503 +/- 0.016 in the one-dimensional discrete Gaussian (DG) model, where the direction never reverses, and to approximately 1.5 in the cubic-lattice six-state clock model. In the cubic-lattice DG model the time stays below half an event sweep and does not grow with system size, whereas those of the random-site samplers grow with exponents of 1.6-2.0. Where the exponent is unchanged, the event chain shortens the time measured in elementary events and raises the number of effective samples per core-second by factors of 43-89 and 58-72 near the roughening transition of the square-lattice DG model, 5.2-11 and 2.4-3.6 in the square-lattice clock model, 11-25 and 3.5-5.2 at the square-lattice Ising critical point, and 3.2-5.7 and 1.3-2.1 at the three-state Potts critical point.",
-      "published": "2026-11-30T18:49:56Z",
-      "updated": "2026-11-30T18:49:56Z",
-      "categories": [
-        "cond-mat.stat-mech",
-        "physics.chem-ph",
-        "physics.comp-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41876v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41876v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41837v1",
-      "title": "exa-dmrg: Toward exascale quantum chemistry with open-source DMRG, from a single CPU core to hundreds of GPUs",
-      "authors": [
-        "Fabian Langkabel",
-        "Fabio Tarocco",
-        "Pi A. B. Haase",
-        "Fabijan Pavošević",
-        "Stefan Knecht",
-        "Roberto Di Remigio Eikås"
-      ],
-      "summary": "The density matrix renormalization group (DMRG) is the method of choice for large active spaces in strongly correlated molecules. We present exa-dmrg, an open-source DMRG program that scales to hundreds of GPUs or thousands of CPU cores. The accuracy of DMRG is set by the bond dimension $D$, and on GPUs the largest affordable $D$ is usually limited by device memory. exa-dmrg is designed around this limit: the largest tensors are distributed across the GPUs, intermediates are formed on the fly rather than stored, and at every step the program decides which data reside on the GPUs, in host memory, or on disk. Nearly all computation is cast as batched matrix multiplications, which GPUs execute most efficiently. We demonstrate the scaling with ground-state calculations on both nitrogenase cofactors in established complete active space (CAS) models. The FeMo cofactor is treated in a (113,76) CAS with spin adaptation at $D = 10\\,000$ SU(2) multiplets; on 256 GPUs a sweep takes about an hour even with tight thresholds, so a fully converged calculation completes in under a day. The P-cluster is treated in a (114,73) CAS with U(1) symmetry at $D = 28\\,000$ on 512 GPUs, where exa-dmrg sustains 12.2 PFLOPS in the matrix-vector products and 9.6 PFLOPS over a full sweep, 12$\\times$ and 40$\\times$ the highest throughputs previously reported for DMRG (Xiang et al. 2024, https://doi.org/10.1021/acs.jctc.3c01228; Menczer et al. 2024, https://doi.org/10.1021/acs.jctc.4c00903). We also compute reactant and transition-state energies for the cytochrome P450 mediated hydroxylation of warfarin, a classic case of drug metabolism. Beyond ground states, exa-dmrg provides excited states, reduced density matrices, orbital entanglement measures, leading Slater determinants, and orbital optimization (DMRG-CASSCF), all accessible through a Python interface, directly or as an active-space solver in PySCF.",
-      "published": "2026-11-30T18:35:17Z",
-      "updated": "2026-11-30T18:35:17Z",
-      "categories": [
-        "physics.chem-ph",
         "cond-mat.str-el",
-        "physics.comp-ph",
-        "quant-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41837v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41837v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41824v1",
-      "title": "Persistence of a first-class particle in the two-species PushASEP",
-      "authors": [
-        "Alikhan Aliaidar",
-        "Yuncherl Choi",
-        "Eunghyun Lee",
-        "Tamirlan Mukazhanov"
-      ],
-      "summary": "A first-class particle starts to the right of $M=N-1$ second-class particles in the two-species PushASEP on $\\Z$. Let $τ$ be the first time this particle is no longer rightmost. For fixed $N$ and $p\\in[0,1]$, we prove that $\\PP_{Y(t)}(τ>t)\\simκ_Nγ_N(Y(t))t^{-M/2}$ whenever $y_N(t)-y_1(t)=o(\\sqrt t)$. For fixed initial gaps the persistence exponent is $M/2$, and the mean capture time is finite exactly when $M\\ge3$. The factor $γ_N$ is a Pitman--Stanley lattice-point count and a positive harmonic function for the killed process; $κ_N$ is a Gaussian integral independent of $p$. We give a joint local limit for the diffusively rescaled positions conditional on survival. When the second-class particles start at consecutive sites, an auxiliary non-collision process has the same survival probability and the same conditional distribution of the uppermost position at each time. For fixed initial sites the two conditional joint limits agree only for $N=2$. We also obtain crossing probabilities from $12\\cdots2$ and $1\\cdots12$ and tails of successive overtaking times.",
-      "published": "2026-11-30T18:28:27Z",
-      "updated": "2026-11-30T18:28:27Z",
-      "categories": [
-        "math.PR",
-        "cond-mat.stat-mech"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41824v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41824v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41821v1",
-      "title": "Spin-selective tunneling in altermagnetic quantum dots",
-      "authors": [
-        "Andrea Maiani",
-        "Simon Wozny",
-        "José Carlos Abadillo-Uriel",
-        "Alberto Cortijo",
-        "Ramón Aguado",
-        "Rubén Seoane Souto"
-      ],
-      "summary": "Spin-based electronic devices rely on the generation and manipulation of spin-polarized currents, where spin selectivity is a key ingredient. In this work, we demonstrate that a quantum dot (QD) defined in an altermagnet acts as an ideal spin-selective element: the two spins are confined differently, which results in unequal tunnel amplitudes to the leads. Unlike ferromagnets, QDs in altermagnets allow for an electrical tuning of the spin splitting and spin selectivity through gates controlling the confining potential. The spin-dependent transmissions produce current steps of unequal height, providing a direct measure of spin selectivity. These effects persist in the presence of Coulomb interactions and spin--orbit coupling, which additionally enables coherent pseudospin rotations. These results establish altermagnetic QDs as versatile building blocks for gate-controlled spintronics and as sensitive probes for altermagnetism at the nanoscale.",
-      "published": "2026-11-30T18:28:03Z",
-      "updated": "2026-11-30T18:28:03Z",
-      "categories": [
-        "cond-mat.mes-hall"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41821v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41821v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41809v1",
-      "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
-      "authors": [
-        "Lee Marom",
-        "Markus J. Buehler"
-      ],
-      "summary": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen, a multi-agent framework that brings this paradigm to physics-driven design, applied to multiscale materials. Agents formalize published mechanisms as category-theoretic models, propose mutations with genetic operators, and use Lean to check behavioral claims before finite-element testing. In one mutation, agents couple sunflower phototropism to bamboo graded-wall mechanics through bending-induced fiber reorientation. The model predicts a 2.46-fold increase in flexural rigidity, and simulations yield 2.45-fold between prescribed orientations. Ranking by interface and domain compatibility finds 100 verified connections with 97% fewer candidates than connectivity-based ranking. From 8 to 32 mechanisms, proofs of individual laws increase fourfold while two-mechanism chains certified by proof reuse increase 27-fold, a basis for cumulative discovery.",
-      "published": "2026-11-30T18:24:26Z",
-      "updated": "2026-11-30T18:24:26Z",
-      "categories": [
-        "cs.AI",
-        "cond-mat.mtrl-sci",
-        "cs.LO"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41809v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41809v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41802v1",
-      "title": "Piezoelectric energy harvesting from ambient vibrations",
-      "authors": [
-        "Igor A. Khovanov"
-      ],
-      "summary": "Converting the mechanical power of ambient environmental vibrations into electrical form allows us to avoid batteries for remote sensors. Understanding and describing the properties of ambient vibration is the first, often-missed step toward efficient power conversion. We consider examples of machinery and vehicle vibrations to demonstrate how their properties can be characterised and to illustrate the key features of ambient vibrations. Another step is to design the corresponding harvester. A piezoelectric harvester consisting of a cantilever that converts ambient vibration into cantilever oscillations and a piezoelectric layer that converts the oscillations into electric charge is considered. The importance of the cantilever's nonlinearity to harvester performance is discussed. Then, by considering several signals representing ambient vibration, it was shown that the interaction between ambient vibration features and the harvester's nonlinearity affects harvester performance. This interaction can degrade or improve the harvester's conversion efficiency. Some open questions related to exploring the nonlinearity for maximising harvester efficiency and to developing adequate models of ambient vibration are outlined.",
-      "published": "2026-11-30T18:22:43Z",
-      "updated": "2026-11-30T18:22:43Z",
-      "categories": [
-        "cond-mat.stat-mech",
-        "physics.app-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41802v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41802v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41780v1",
-      "title": "From molecular to atomic superionic water under extreme confinement and pressure",
-      "authors": [
-        "Ioachim G. Dusa",
-        "Chris J. Pickard",
-        "Angelos Michaelides",
-        "Christoph Schran"
-      ],
-      "summary": "Confined at the nanoscale, water forms phases with no bulk counterpart. It turns superionic at around 10 GPa, an order of magnitude below bulk, while preserving its molecular identity. In contrast, bulk water becomes superionic and non-molecular only under extreme conditions, beyond 100 GPa and thousands of kelvin. How these two superionic states connect, where confinement meets extreme pressure, remains unexplored. Here, using machine learning potentials at first-principles accuracy, we map the phase behaviour of water confined between idealised walls from ambient conditions to 550 GPa. We find that confined water hosts two distinct superionic states: a molecular one that persists up to 225 GPa, and an atomic one with symmetric O-H-O bonds at even higher pressures. Across this crossover, proton transport changes from the Grotthuss mechanism to angular hops of the hydrogens about the oxygens. Replacing the idealised walls with fully flexible diamond surfaces, we find that both transport regimes persist. Electronically, the oxygen lone pairs survive compression and the band gap of the water-wall system falls well below that of bulk water. Confinement thus opens a new route to high-pressure phases of water, reshaping its structure, proton dynamics and electronic properties alike.",
-      "published": "2026-11-30T18:13:10Z",
-      "updated": "2026-11-30T18:13:10Z",
-      "categories": [
-        "cond-mat.mtrl-sci",
-        "physics.chem-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41780v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41780v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41751v1",
-      "title": "Optimizing the performances of quantum sensing foils based on boron vacancy centers in hexagonal boron nitride",
-      "authors": [
-        "J. Lacaze",
-        "T. Clua-Provost",
-        "T. Poirier",
-        "L. Houzelle",
-        "C. Crunteanu-Stanescu",
-        "C. Robert",
-        "T. Michel",
-        "B. Gil",
-        "G. Cassabois",
-        "J. H. Edgar",
-        "V. Jacques"
-      ],
-      "summary": "Boron vacancy (V$_\\text{B}^-$) centers in hexagonal boron nitride (hBN) offer a promising route toward quantum sensing and imaging technologies based on a two-dimensional material platform. In this work, we investigate the optical and spin properties of V$_\\text{B}^-$ center ensembles generated by neutron irradiation of monoisotopic h$^{10}$B$^{15}$N crystals over a broad range of irradiation doses, with the aim of identifying the irradiation conditions that optimize magnetic field sensing performance. By systematically comparing measurements performed on hBN flakes of identical thickness ($\\sim 20$ nm), we first identify an irradiation threshold beyond which the photoluminescence intensity decreases, reflecting both a reduction in the quantum efficiency of V$_\\text{B}^-$ centers and a saturation of their density at high doses. We then study the dependence of the spin properties on neutron irradiation dose, focusing on the zero-field splitting parameters, the optically detected magnetic resonance (ODMR) response, and spin relaxation dynamics. These measurements identify an optimal neutron irradiation regime yielding a DC magnetic field sensitivity of $η_{\\rm opt}\\sim 10~μ$T/$\\sqrt{\\rm Hz}$ under diffraction-limited laser excitation, while maintaining spin coherence times close to the limit imposed by fluctuations of the intrinsic nuclear spin bath in hBN. Our results provide important guidelines for optimizing V$_\\text{B}^-$ center ensembles in hBN for two-dimensional quantum sensing applications",
-      "published": "2026-11-30T17:56:23Z",
-      "updated": "2026-11-30T17:56:23Z",
-      "categories": [
-        "quant-ph",
         "cond-mat.mtrl-sci"
       ],
-      "abstractURL": "https://arxiv.org/abs/2611.41751v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41751v1",
+      "abstractURL": "https://arxiv.org/abs/2612.02449v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02449v1",
       "score": 0.0
     },
     {
-      "arxivID": "2611.41750v1",
-      "title": "The Magnon Hall Effect as Amplifier and Switch in Current Conversion Processes in a Magnetic Insulator/Metal Heterostructure",
+      "arxivID": "2612.02441v1",
+      "title": "Inverse magnetocaloric effect in spin-1 Heisenberg antiferromagnetic chains for high magnetic field and ultra-low temperature refrigeration",
       "authors": [
-        "I. I. Lyapilin"
+        "Anguie Gonzalez Duque",
+        "Alexander M. Donald",
+        "Sangyun Lee",
+        "Shuyi Li",
+        "Rasul Gazizulin",
+        "Chunjing Jia"
       ],
-      "summary": "The transformation process(conversion)of a spin-wave current into a diffusive spin current mediated by conduction electrons has been examined within the context of the magnon Hall effect taking place in a magnetic insulator/non-magnetic metal heterostructure. It has been demonstrated that the thermal magnon Hall effect can be controlled through external parameters, such as an applied magnetic field or a temperature gradient, thereby affecting the current conversion mechanism. This conversion process can be utilized both to identify the interaction mechanism behind the magnon Hall effect and to measure its magnitude. Additionally, the thermal magnon Hall effect has been found to function as a separator, amplifier, and switch in current conversion processes.",
-      "published": "2026-11-30T17:56:12Z",
-      "updated": "2026-11-30T17:56:12Z",
+      "summary": "Correlated quantum magnets with field induced quantum phase transitions are attracting renewed interest as ultra-low temperature magnetic refrigerants. Here we present a numerical study of the inverse magnetocaloric effect in the spin-1 Heisenberg antiferromagnetic chains (HAFCs) with easy-plane single ion anisotropy D, covering a wide temperature range from 2 K down to the sub-millikelvin regime. Using two complementary criteria, the isothermal entropy change and the adiabatic cooling factor, we map the magnetocaloric performance across the anisotropy ratio D/J and find that both improve markedly with stronger easy-plane anisotropy, while dropping to their weakest at the field-free transition between the Haldane and large-D phases. We evaluate both criteria over the coupling strength compatible with the existence of the inverse effect, and with those reported for realistic spin-1 chain compounds. This identifies the exchange couplings, anisotropies and critical fields over which such a refrigerant can be realized, providing quantitative guidance for the design of new quantum-critical magnetic refrigerants with enhanced performance compared to traditional linear-B/T coolants. Specifically, ultra-low temperatures below 10 mK are achieved in finite magnetic fields, significantly extending the available parameter space for quantum experiments.",
+      "published": "2026-12-01T18:59:09Z",
+      "updated": "2026-12-01T18:59:09Z",
       "categories": [
-        "cond-mat.mes-hall"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41750v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41750v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41743v1",
-      "title": "What is non-hyperbolicity, that we should be mindful of it? Noise as a constituent of chaos",
-      "authors": [
-        "Igor A. Khovanov"
-      ],
-      "summary": "No chaotic trajectory has ever been observed free from perturbation: in experiments, it arises from thermal and environmental fluctuations, while in numerical simulations, it stems from truncation and round-off errors. I argue that this ubiquitous presence of noise carries three fundamental consequences for the study of chaotic dynamical systems. First, a typical chaotic trajectory, whether computed or measured, has the status of a realization of a stochastic process rather than of an exact deterministic solution, and must be treated as such. This profoundly affects data-driven machine-learning models. Second, the noisy system itself becomes the proper object of study, where the noise intensity sets a fundamental resolution limit below which the fine structure of an attractor ceases to have physical meaning. Third, the dynamical role of noise depends entirely on the question being asked. While noise obscures non-hyperbolicity in bulk statistics at any fixed noise level, it actively exposes specific underlying structures of the attractor through rare large deviations and the precise manner in which predictability is lost. I present evidence supporting this framework for quasi-hyperbolic and non-hyperbolic attractors. Finally, I examine the implications for numerical practice and data-driven modeling, and outline open problems.",
-      "published": "2026-11-30T17:51:12Z",
-      "updated": "2026-11-30T17:51:12Z",
-      "categories": [
-        "nlin.CD",
-        "cond-mat.stat-mech"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41743v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41743v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41705v1",
-      "title": "Thermodynamic work in the quantum regime",
-      "authors": [
-        "Tara Kalsi",
-        "Akira Sone",
-        "Marcus V. S. Bonança",
-        "Sebastian Deffner"
-      ],
-      "summary": "In the English language, there is a myriad of synonyms for the word work, such as labor, task, job, chore, onus, etc. Yet, in theories of classical physics, work is not only one of the most central, but also most unambiguously defined concepts that is often expressed as force times displacement. Curiously, the quantum domain appears to be more akin to the English language than to classical physics in the sense that a plethora of different notions of quantum work have been proposed. This review summarizes and discusses the most important notions that have had a significant impact in the literature. Particular emphasis is put on pedagogical accessibility and a mostly self-consistent presentation of one of the most fundamental topics in modern quantum physics.",
-      "published": "2026-11-30T17:35:50Z",
-      "updated": "2026-11-30T17:35:50Z",
-      "categories": [
-        "quant-ph",
-        "cond-mat.stat-mech"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41705v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41705v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41648v1",
-      "title": "Nonequilibrium susceptibilities near ordering instabilities: transient short-range order, thermalization, and finite-size effects in correlated lattice systems",
-      "authors": [
-        "Nathan Perruchoud",
-        "Maksymilian Środa",
-        "Philipp Werner"
-      ],
-      "summary": "We study the real-time dynamics of susceptibilities and nonlocal correlations close to ordering instabilities in two half-filled models on the square lattice: the Hubbard model within the fluctuation-exchange approximation and an electron-phonon model with acoustic phonons within the Migdal approximation. By compressing the nonequilibrium Green's functions in time as quantics tensor trains, we reach lattices of up to $256\\times256$ sites. Starting from a cold noninteracting state, the Hubbard interaction or the electron-phonon coupling is ramped up to a value for which the thermalized system is close to an antiferromagnetic or charge-density-wave instability. In both models, the corresponding susceptibility at $(π,π)$ is transiently enhanced, and the correlation length grows by several lattice spacings before decreasing to the thermalized value. Effective temperatures extracted from the distribution functions show a slow relaxation toward the thermal state. Our results indicate that two ingredients are sufficient to transiently enhance short-range order in correlated lattice systems: proximity to an ordering instability and a ramp which is faster than the heating of the electrons. The effect depends strongly on the lattice size, which makes large lattices, and hence compressed representations of the Green's functions, essential for numerical investigations.",
-      "published": "2026-11-30T17:09:05Z",
-      "updated": "2026-11-30T17:09:05Z",
-      "categories": [
+        "cond-mat.mtrl-sci",
         "cond-mat.str-el"
       ],
-      "abstractURL": "https://arxiv.org/abs/2611.41648v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41648v1",
+      "abstractURL": "https://arxiv.org/abs/2612.02441v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02441v1",
       "score": 0.0
     },
     {
-      "arxivID": "2611.41646v1",
-      "title": "Local learnable coarsening of unstructured grids",
+      "arxivID": "2612.02423v1",
+      "title": "Dynamics of entanglement entropy after a global quantum quench in integrable field theories",
       "authors": [
-        "Alexander Ryabov",
-        "Viacheslav Naumov",
-        "Sergei Shumilin",
-        "Nikolay Yavich",
-        "Sayan Ranu",
-        "N. M. Anoop Krishnan",
-        "Evgeny Burnaev",
-        "Vladimir Vanovskiy"
-      ],
-      "summary": "Efficient simulations of physical systems described by partial differential equations (PDEs) require computational methods to adequately reduce computational resources without compromising the accuracy of the simulation. One such method is to coarsen the computational grid. In the case of strongly heterogeneous reservoirs, the accuracy of a coarse flow simulation is affected by the choice of the location of coarse cells, and the manner in which they average permeability. Here, we propose a local coarsening approach for Voronoi grids. We define a number of 'anchors' on the fine grid and grow a region from each anchor using a breadth-first search algorithm. The same graph neural network processes each region independently, using cell coordinates relative to its anchor. Cells in overlapping regions can be assigned softly to several anchors. These weights determine the sites of the coarse Voronoi grid. We set coarse permeability and storage from the fine field and coarse geometry, and learn corrections to face transmissibilities. We train through an implicit finite-volume solver using fine-grid sensor pressures and well rates as targets. We reduce the number of cells in each of the square and hexagonal Brugge domains by about an order of magnitude. Across both domains and storage rules, the global baseline's mean test sensor error was 3.1 to 5.4 times that of the local model.",
-      "published": "2026-11-30T17:07:55Z",
-      "updated": "2026-11-30T17:07:55Z",
-      "categories": [
-        "physics.comp-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41646v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41646v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41638v1",
-      "title": "Continuous family of time-optimal control protocols for various constraints",
-      "authors": [
-        "Maxim S. Shamsutdinov",
-        "Ekaterina S. Lebedeva",
-        "Andrei A. Stepanenko",
-        "Maxim A. Gorlach"
-      ],
-      "summary": "Many applications require to bring the quantum system to the prescribed state within the minimal possible time. The optimal control needed for such a purpose naturally depends on the constraints imposed on the system Hamiltonian by the physical setup. Here we construct a family of time-optimal controls for a broad class of constraints on the Hamiltonian revealing the dependence of the quantum speed limit on the specific structure of the constraints. We illustrate our results on the problem of quantum state transfer in few-qubit lattices and trace the evolution of the optimal control depending on the structure of the constraints.",
-      "published": "2026-11-30T17:02:55Z",
-      "updated": "2026-11-30T17:02:55Z",
-      "categories": [
-        "quant-ph",
-        "cond-mat.mes-hall"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41638v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41638v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41630v1",
-      "title": "Vortex-Like Patterns in Coupled-Oscillator Networks and Neuronal Networks",
-      "authors": [
-        "Ramón Nartallo-Kaluarachchi",
-        "David Beers",
-        "Elvira G. Guzmán",
-        "Gustavo Deco",
-        "Morten L. Kringelbach",
-        "Renaud Lambiotte",
-        "Alain Goriely",
-        "Mason A. Porter"
-      ],
-      "summary": "The dynamics of brain networks include complex and coordinated spatiotemporal patterns, and it is thus common to model brain dynamics using coupled phase oscillators on networks. They provide an important lens to study vortex-like dynamics in the human brain. Approaches to identify vortices in neuronal dynamics have relied on a geometric picture of the brain, and they have approximated the cortex as a regular grid of plaquettes (i.e., the small regions of a regular lattice), rather than as a network of interconnected regions. The reason for this is that traditional approaches to identify vortices rely on a regular organization of plaquettes. In this paper, we introduce a framework that is based on discrete Hodge theory to identify and quantify the amount of vortex-like dynamics on networks with general undirected topologies. We evaluate our approach, in which we calculate a generalized notion of vorticity that we call \\emph{Hodge vorticity}, using Monte-Carlo (MC) simulations of the XY model on a two-dimensional square lattice, MC simulations on structural brain networks of different sizes, and comparisons of} our results with a traditional vortex-identification approach. We then apply our vortex-identification approach to human functional neuroimaging data and provide evidence that task-activated dynamics have higher vorticities than the resting state. Finally, we expand the neuroimaging data in eigenmodes of a normalized Hodge Laplacian, and we use them to calculate a measure of the complexity of the dynamics. We thereby illustrate that task-activated vortex-like neuronal dynamics are more complex than resting-state neuronal dynamics.",
-      "published": "2026-11-30T17:00:07Z",
-      "updated": "2026-11-30T17:00:07Z",
-      "categories": [
-        "q-bio.NC",
-        "cond-mat.stat-mech"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41630v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41630v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41625v1",
-      "title": "Toward Foundation Models for Quantum Dynamics with Provable Generalization",
-      "authors": [
-        "Guijing Duan",
-        "Chen Mo",
-        "Di Luo"
-      ],
-      "summary": "Understanding quantum many-body dynamics is central to uncovering nonequilibrium phenomena and advancing quantum simulation. However, efficiently characterizing observable evolution across initial states, Hamiltonian parameters, and evolution times remains a major challenge. Here, we develop a foundation model built on physical principles that learns observable dynamics from noisy measurements without requiring knowledge of the microscopic form of the Hamiltonian. For every Hamiltonian with finite-range, static or smoothly time-dependent interactions and a fixed number of tunable parameters, we prove that observable dynamics can be learned with a sample complexity independent of system size and polynomial in the evolution horizon. Although trained only on random product states, the model generalizes to locally flat test distributions that include entangled states, and a single set of classical-shadow measurements predicts a broad class of observables at a cost logarithmic in system size. Numerical simulations of static and periodically driven transverse-field Ising models, together with experimental data from a superconducting quantum processor, confirm accurate predictions at unmeasured settings, including coherence-sensitive dynamics. Our results opens up a promising path toward foundation models for quantum many-body dynamics with provable generalization.",
-      "published": "2026-11-30T16:57:03Z",
-      "updated": "2026-11-30T16:57:03Z",
-      "categories": [
-        "quant-ph",
-        "cond-mat.str-el"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41625v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41625v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41624v1",
-      "title": "Drag, lift and torque correlations for monodispersed suspensions of oblate particles in linear shear flow at low Reynolds numbers",
-      "authors": [
-        "Francesca Zucchelli",
-        "Bastien Chopard",
-        "Jonas Latt"
-      ],
-      "summary": "The fidelity of unresolved CFD--DEM simulations of particle-laden flows is subordinate to the closures describing the hydrodynamic loads on each particle, yet no closure is currently available for oblate particles in crowded suspensions under linear shear flow at low Reynolds numbers. In this work, particle-resolved lattice Boltzmann simulations were performed on fixed, isotropic random suspensions of oblate ellipsoids of aspect ratio $0.25$, with solid volume fractions from $0.2\\%$ to $15\\%$ and slip Reynolds numbers between $0.1$ and $1$, complemented by isolated oblate simulations. Moving the isolated particle across the domain height allowed the effects of slip and shear to be separated: the force was found to depend on the local slip alone, whereas slip inertia gives rise to a pitching torque agreeing with exact theory. In suspension, the drag retains the $\\cos^2θ$ dependence on the incidence angle of the isolated oblate, but crowding raises the axial resistance more strongly than the transverse one: the face-on to edge-on drag ratio grows from $1.27$ (isolated oblate) to $1.66$ at $φ=15\\%$, an orientation-dependent drag enhancement that conventional spherical voidage corrections fail to capture, even at low solid volume fractions. The lift follows directly from the drag anisotropy without any fitted constant, while crowding affects the viscous Jeffery torque and the inertial pitching torque differently. The resulting closure is anchored on the exact Stokes resistances, to which it reduces as $Re$ and $φ$ approach $0$, requires eleven fitted constants, reproduces the mean drag within $1.7\\%$ for $φ\\ge2\\%$ and is ready to be used in CFD--DEM simulations of particle-laden flows.",
-      "published": "2026-11-30T16:56:30Z",
-      "updated": "2026-11-30T16:56:30Z",
-      "categories": [
-        "physics.comp-ph",
-        "physics.flu-dyn"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41624v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41624v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41613v1",
-      "title": "CrysViz: A Portable, Browser-Based Tool for Crystal Structure Visualisation and Analysis",
-      "authors": [
-        "Abhijith S. Parackal",
-        "Oscar Bulancea-Lindvall",
-        "Henricus R. A. ten Eikelder",
-        "Rickard Armiento",
-        "Florian Trybel"
-      ],
-      "summary": "Visualisation, modification and analysis of crystal and molecular structures is essential in materials science, physics, and chemistry. We present CrysViz (crysviz.org), a lightweight, open-source (AGPL-3.0-or-later, https://github.com/CrysViz/crysviz) crystal structure visualisation and analysis tool that runs entirely on the user's device in a standard web browser, requiring neither a backend server nor an installation step. Structures are read as CIF files or from input/output files of popular computational software, e.g., VASP and Quantum~ESPRESSO, or retrieved from OPTIMADE-compatible databases. Beyond an extensive set of visualisation features with both fast and high-fidelity modes (including ray tracing and path tracing for publication-quality figures), CrysViz allows symmetry analysis and refinement, distance/angle measurement, bond-length histograms, and the playback of relaxation and molecular dynamics trajectories, which can also be computed on the device with different machine-learned interatomic potentials, all executed locally via WebAssembly. It can also be embedded as a widget in other websites. We describe the design choices that make CrysViz portable across essentially any device and browser, its customisability (per-species colour schemes, user-defined bond cutoffs, selectable rendering pipelines, etc.), and how it complements existing visualisation tools.",
-      "published": "2026-11-30T16:49:46Z",
-      "updated": "2026-11-30T16:49:46Z",
-      "categories": [
-        "cond-mat.mtrl-sci"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41613v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41613v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41612v1",
-      "title": "Superfluid weight in a Bardeen-Cooper-Schrieffer (BCS) model of heavy and light fermions of twisted bilayer graphene",
-      "authors": [
-        "Anushree Datta",
-        "Eeli O. Lamponen",
-        "Haoyu Hu",
-        "Pertti J. Hakonen",
-        "Dmitri K. Efetov",
-        "B. Andrei Bernevig",
-        "Päivi Törmä"
-      ],
-      "summary": "We study superconductivity in twisted bilayer graphene (TBG) in a BCS formalism using the topological heavy fermion model. We calculate the superfluid weight (stiffness) and its quantum geometric contribution by self-consistently solving the BCS system assuming an attraction on top of the renormalized TBG bands with local self-energy. While the pairing resides in the heavy electrons of TBG, the light ones are found to be crucial for the stiffness. This arises from the heavy and light electron hybridization and concentration of quantum geometry near the $Γ$-point. Our calculated superfluid weight and transition temperatures are consistent with current experiments. The temperature dependence of the superfluid weight helps distinguish pairing gap structures, irrespective of the (yet unknown) mechanism and origin of the pairing.",
-      "published": "2026-11-30T16:49:36Z",
-      "updated": "2026-11-30T16:49:36Z",
-      "categories": [
-        "cond-mat.supr-con"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41612v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41612v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41547v1",
-      "title": "Uncovering nonlinear dynamics hidden by correlated noise",
-      "authors": [
-        "Cai Dieball",
-        "Leonardo Rydin Gorjão",
-        "Klaus Lehnertz",
-        "Dirk Witthaut"
-      ],
-      "summary": "The drift of a stochastic system, i.e., the deterministic forces acting on it, is commonly inferred from trajectories via the mean increment at a given state, known as the Kramers-Moyal coefficient. This approach implicitly assumes that the noise is uncorrelated in time, which is rarely the case in real-world complex systems. We show that temporally correlated noise can hide the drift entirely from short increments, since for stationary one-dimensional dynamics with differentiable trajectories the mean velocity at any given position vanishes. Finite sampling intervals partially restore the drift, which explains the partial success of past applications. To gain intuition, we trace this effect to Onsager's regression of fluctuations. Finally, we introduce a two-increment estimator that eliminates the noise correlations and infers the drift together with the noise correlation time. We demonstrate it on a simulated double well, on a tracer in an active bacterial bath, and on frequency fluctuations in the Great Britain power grid, where it reveals important nonlinear signatures of frequency control despite long and intricate correlations in power imbalances.",
-      "published": "2026-11-30T16:25:19Z",
-      "updated": "2026-11-30T16:25:19Z",
-      "categories": [
-        "cond-mat.stat-mech",
-        "cond-mat.soft",
-        "physics.data-an"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41547v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41547v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41545v1",
-      "title": "Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel",
-      "authors": [
-        "Sebastián Echeverri Restrepo",
-        "Stephan Baggeröhr",
-        "Hanzheng Huang",
-        "Diana Airas Prol",
-        "Sandra Bonjer",
-        "Stefan Geerts",
-        "Boris Minov",
-        "Cees Taal",
-        "Pei Yan"
-      ],
-      "summary": "Quantifying the bainite fraction in mixed bainite-martensite microstructures in bearing steels is important for process and quality control in bearing manufacture. In such steels, bainite and martensite exhibit strongly overlapping features in light-optical micrographs, often precluding reliable manual assessment. We present a deep learning regression method that predicts a dilatometry-derived reference bainite fraction directly from unsegmented optical images. Reference bainite fractions spanning the transformation range were generated by interrupting the bainitic transformation at points identified from the dilatometer length-change response. A deep neural network was trained using the captured optical micrographs and corresponding dilatometry-derived bainite fractions. The validation of the trained network covered held-out specimens within the same microscope domain, repeated metallographic preparation, and images from two additional microscopes. The lowest prediction errors were obtained within the original microscope domain while maintaining strong agreement after repeated metallographic preparation. Larger errors were observed for images acquired with the additional microscopes. The iterated mean filter reduced prediction errors for the two additional imaging workflows. These results demonstrate the feasibility of predicting reference bainite fractions directly from unsegmented optical images of high-carbon bearing steel. The approach requires neither image segmentation nor manual phase annotation.",
-      "published": "2026-11-30T16:24:08Z",
-      "updated": "2026-11-30T16:24:08Z",
-      "categories": [
-        "cs.CV",
-        "cond-mat.mtrl-sci",
-        "cs.LG"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41545v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41545v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41544v1",
-      "title": "Performance-portable spectral difference simulation of multi-species reacting flows on CPUs and GPUs",
-      "authors": [
-        "Romaric Simo Tamou",
-        "Thomas Marchal",
-        "Carlos Montilla",
-        "Jean-François Boussuge"
-      ],
-      "summary": "High-order discretizations and performance-portable programming models are two routes to cheaper simulations of turbulent reacting flows, but few solvers combine them for multi-species chemistry on both central and graphics processing units (CPUs and GPUs). This work extends HOPPS, a spectral difference solver written once in C++ with Kokkos, to compressible multi-species reacting flows with tabulated thermochemistry and a nine-species hydrogen-air mechanism. The physical models are selected at compile time. HOPPS on CPU and on GPU is cross-verified against the legacy Fortran solver JAGUAR on a non-reacting and a reacting three-dimensional Taylor-Green vortex. On AMD Genoa nodes, HOPPS is 1.7 to 2.8 times faster than JAGUAR. In strong scaling on AMD Rome nodes, for 10^8 degrees of freedom, the parallel efficiency at 6400 cores is 1.02 in the non-reacting case and 0.97 in the reacting case. On GPUs, the compute kernels follow the storage of the fields by element and keep the solution gradients in shared memory. One Nvidia H100 and one AMD MI300A then reach the same cost per degree of freedom, 3.8 to 4.5 times lower than that of a full 192-core AMD Genoa node. In weak scaling at 5x10^6 degrees of freedom per GPU, the parallel efficiency is between 0.85 and 0.95 in both cases on 512 H100 GPUs, 1024 graphics compute dies of AMD MI250X and 256 MI300A. On both CPUs and GPUs, activating chemistry multiplies the cost per degree of freedom by two to 2.5, with nearly the same or a higher parallel efficiency.",
-      "published": "2026-11-30T16:23:46Z",
-      "updated": "2026-11-30T16:23:46Z",
-      "categories": [
-        "physics.comp-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41544v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41544v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41541v1",
-      "title": "jVMC 2.0: A modular and scalable library for neural quantum states",
-      "authors": [
-        "Massimo Solinas",
-        "Sven Benjamin Kožić",
-        "Wladislaw Krinitsin",
-        "Jonas B. Rigo",
-        "Noe Salmeron",
-        "Markus Schmitt"
-      ],
-      "summary": "We present jVMC 2.0, the second generation of the JAX-based jVMC library for variational Monte Carlo with neural quantum states. This new version was rebuilt from the ground up for large-scale simulations: samples, network evaluations and Jacobian products are sharded across multiple GPUs and nodes, and memory-efficient distributed linear algebra allows models with large numbers of parameters. A modular design around networks, samplers, operators, objective functions, solvers, time integrators and optimizers makes the library easy to extend, and it now supports continuous-space systems, fermions, symmetry projections, autoregressive and transformer architectures, and mixed-precision arithmetic. After benchmarking its scaling across devices, we showcase exemplary applications: ground states of the frustrated $J_1$--$J_2$ model with mixed precision and of electrons in a two-dimensional quantum dot, and quench dynamics in the two-dimensional transverse-field Ising model on lattices of up to $10\\times10$ sites.",
-      "published": "2026-11-30T16:23:03Z",
-      "updated": "2026-11-30T16:23:03Z",
-      "categories": [
-        "quant-ph",
-        "cond-mat.str-el",
-        "cs.LG",
-        "cs.MS",
-        "physics.comp-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41541v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41541v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41532v1",
-      "title": "Path-Resolved Molecular Dynamics Framework for Dumbbell-Interstitial Transport in Fe-Cr Alloys",
-      "authors": [
-        "Yasir Mahmood",
-        "Mathew M. Swisher",
-        "Sourabh Bhagwan Kadambi",
-        "Mukesh Bachhav",
-        "Jia-Hong Ke"
-      ],
-      "summary": "Accurate prediction of radiation-induced segregation in structural alloys hinges on the availability of species-specific transport coefficients, particularly the defect-solute coupling terms that govern correlated atomic transport. While molecular dynamics (MD) simulations converge relatively quickly for species self-transport coefficients, cross-species coupling terms remain challenging to evaluate owing to slow statistical convergence. This challenge becomes even more significant in non-dilute or concentrated alloys, where transport is influenced by a diverse range of local chemical environments that are difficult to represent within dilute-alloy kinetic descriptions. In this work, we present a path-resolved MD framework for calculating self-interstitial-mediated transport in model Fe-Cr alloys. Our approach focuses on atoms lying along the defect trajectory and dynamically disturbed by defect motion, rather than averaging over the entire system, thereby enabling improved statistical reliability in the calculation of both diagonal and off-diagonal transport coefficients. We further track the evolving chemical identity of the migrating dumbbell and show a pronounced increase in Fe-Fe dumbbell occupancy at elevated temperatures in dilute alloys, accompanied by a weakening of Cr defect displacement coupling at elevated temperatures. These configuration and coupling trends provide a consistent microscopic basis for the temperature-composition dependence of the defect-mediated Onsager coefficients and the resulting Cr selectivity of interstitial transport. This work demonstrates the potential of path-resolved MD as a practical route for evaluating interstitial-mediated transport in concentrated alloys and informing multiscale models of radiation-induced segregation.",
-      "published": "2026-11-30T16:17:12Z",
-      "updated": "2026-11-30T16:17:12Z",
-      "categories": [
-        "cond-mat.mtrl-sci"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41532v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41532v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41531v1",
-      "title": "Optimal Scaling of Thermodynamic Uncertainty in Fermion Chains",
-      "authors": [
-        "Zhiyuan Yao"
-      ],
-      "summary": "In classical Markov dynamics, the thermodynamic uncertainty relation bounds the product $P$ of entropy production and relative current variance from below by $2$. Quantum coherence can violate this bound, yet how fast $P$ can fall with system size and at what resource cost has remained open. For chains of $n$ noninteracting fermionic modes, precision is limited by how sharply transmission can switch between $0$ and $1$ in energy: we prove that $P$ falls no faster than $\\log n/n^2$, and construct chains attaining this optimal scaling at every length with finite current. Moreover, the contact linewidth per transferred particle must grow logarithmically with $1/P$, which is achievable; for bounded contacts, $P$ can vanish only at vanishing current. Coherently driven open quantum systems coupled to thermal baths therefore have no positive lower bound on $P$: in Hilbert-space dimension $N$, the minimal product decays at least as fast as $\\log\\log N/(\\log N)^2$.",
-      "published": "2026-11-30T16:17:08Z",
-      "updated": "2026-11-30T16:17:08Z",
-      "categories": [
-        "cond-mat.stat-mech",
-        "cond-mat.mes-hall",
-        "quant-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41531v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41531v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41511v1",
-      "title": "Solitons and vortices in non-equilibrium photon condensates",
-      "authors": [
-        "Michiel Yzewyn",
-        "Michiel Wouters"
-      ],
-      "summary": "We investigate the stability and size of solitons and vortices in Bose-Einstein condensates of photons in dye filled microcavities using a classical field model. In contrast to interacting bosonic systems where the healing length is dictated by the interaction strength, we show analytically that the healing length for non-interacting driven-dissipative photon condensates depends on the losses and thermalization rate. We find that the solitons are not stable with respect to the spontaneous emission noise. Vortices do persist in the presence of noise and our analytical formula for the healing length agrees well with the vortex core size, both for lattices and in the continuum limit",
-      "published": "2026-11-30T16:10:39Z",
-      "updated": "2026-11-30T16:10:39Z",
-      "categories": [
-        "cond-mat.quant-gas",
-        "cond-mat.stat-mech",
-        "physics.optics"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41511v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41511v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41498v1",
-      "title": "Isotropic Failure Without Symmetry: Stochastic Fracture Topology Optimization Converges on and Rivals Bioinspired Architected Materials",
-      "authors": [
-        "Jaime A. Berkovich",
-        "Markus J. Buehler"
-      ],
-      "summary": "Brittle materials fail through interactions between architecture, defects, and loading direction. We introduce CRAX, a JAX-based topology optimization framework differentiating through phase-field fracture simulations with spatially correlated strength and toughness disorder. For periodic materials, optimization over loading directions yields a cell without point symmetry with the lowest maximum directional variation across simulated stiffness, strength, work, and apparent toughness among tested cells. Printed specimens of this cell show no detectable directional dependence in strength or work across 12 orientations. Under uniaxial loading, another cell matches the best canonical lattices in simulated work and lies with them on the work-strength Pareto front; a local-volume constraint improves single-member-loss tolerance at similar work. CRAX discovers foam-like and nacre-like motifs without templates. On seven of eight structural benchmarks, selected CRAX designs absorb 1.31-4.10 times the work of stiffness-optimal counterparts, and the same solver recovers six material and disorder parameters within 5% from synthetic fracture histories.",
-      "published": "2026-11-30T16:06:27Z",
-      "updated": "2026-11-30T16:06:27Z",
-      "categories": [
-        "cond-mat.mtrl-sci",
-        "cond-mat.dis-nn",
-        "cond-mat.mes-hall",
-        "cs.LG"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41498v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41498v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41494v1",
-      "title": "Universal Magnetic Scaling of the Quantum Metric: Implications for the Magneto-Optical Voigt Effect",
-      "authors": [
-        "Yongpan Li",
-        "Cheng-Cheng Liu"
-      ],
-      "summary": "Quantum geometry has emerged as a microscopic framework for understanding a broad range of physical phenomena. The Berry curvature shares the time-reversal-odd axial-vector character of magnetization, naturally allowing linear magnetic scaling in phenomena such as the anomalous Hall and magneto-optical Kerr and Faraday effects. In contrast, the quantum metric is time-reversal even and transforms differently from magnetic order under spatial symmetries, leaving its magnetic scaling less understood. Here we establish universal selection rules governing the magnetic scaling of the quantum metric by combining time reversal and crystalline rotational symmetries. We show that the leading symmetry-allowed magnetic contribution to the in-plane quantum metric is quadratic in the in-plane magnetic order for fourfold- and sixfold-symmetric lattices and for threefold-symmetric lattices with purely in-plane magnetic order. Remarkably, we predict an unconventional linear scaling with a small in-plane magnetic component in threefold-symmetric lattices when the out-of-plane component is large and nearly fixed. Through the symmetric optical conductivity tensor, these scaling laws manifest in the magneto-optical Voigt effect. Furthermore, in the two scaling regimes, both the quantum metric and the Voigt response exhibit distinct rotational behaviors: corotation with the in-plane magnetic order in the quadratic regime and counterrotation by half the magnetic-order rotation angle in the linear regime. Tight-binding calculations verify both scaling regimes, while first-principles calculations for antiferromagnetic bilayer CrI$_3$ exemplify the predicted linear regime. Our selection rules provide a general framework for understanding how magnetic order shapes quantum geometry and constrain the magnetic scaling of a broader class of responses governed by the quantum metric.",
-      "published": "2026-11-30T16:04:47Z",
-      "updated": "2026-11-30T16:04:47Z",
-      "categories": [
-        "cond-mat.mtrl-sci",
-        "cond-mat.mes-hall",
-        "physics.comp-ph",
-        "physics.optics"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41494v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41494v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41477v1",
-      "title": "Magnetic feedback cooling of a Meissner-levitated micromagnet",
-      "authors": [
-        "Andrea Marchese",
-        "Pietro Oreglia",
-        "Gianluca Rastelli",
-        "Andrea Vinante"
-      ],
-      "summary": "We cool a librational mode of a levitated micromagnet in a superconducting Meissner trap using a magnetic feedback technique. To detect the Brownian motion of the micromagnet and to generate the required feedback force, we employ a dedicated system of magnetic coils integrated into the trap and positioned close to the micromagnet. We use two distinct and uncorrelated detection coils to monitor the Brownian motion: the first one is employed in the feedback loop and is affected by the squashing effect, whereas the second one is not part of the loop. We apply feedback cooling at two different pressure values: a high-pressure regime, characterized by a quality factor $Q_{hi-p} \\simeq 7.7 \\cdot 10^{2}$, and a low-pressure regime, characterized by a quality factor $Q_{low-p} \\simeq 1.6 \\cdot 10^{5}$. We analyze our experimental data according to a theoretical model for our specific feedback filter and scheme. Estimating a temperature of $7.9 \\pm 1.3~\\mathrm{K}$ in absence of feedback, we cool the librational mode down to a temperature of $6 \\pm 1~\\mathrm{mK}$ at low pressure.",
-      "published": "2026-11-30T15:58:25Z",
-      "updated": "2026-11-30T15:58:25Z",
-      "categories": [
-        "quant-ph",
-        "cond-mat.mes-hall",
-        "physics.app-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41477v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41477v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41473v1",
-      "title": "Determining electron transfer flows between ligands and substrates with density functional theory in real time",
-      "authors": [
-        "Emmi P. Gareis",
-        "Stephan Kümmel"
-      ],
-      "summary": "Charge transfer between a ligand and a substrate to which the ligand is anchored is a decisive process in many systems that convert light into other forms of energy. We discuss how the efficiency of such processes can be quantified using density functional theory (DFT) in real time. Our approach focuses on the evaluation of the time-dependent density as the specific observable that can be exact in DFT. It avoids interpreting auxiliary quantities such as Kohn-Sham eigenvalues, can benefit from the computational efficiency of real-time propagation for large systems, and allows to quantify the electronic connectivity on an atomistic scale. We use it to study the electron transfer between phenylphosphonic acid and a WO3 cluster, as the combination of WO3 and anchored molecular complexes is promising for photoelectrochemical water splitting. In line with common sense expectations we find that covalent anchoring of the ligand leads to a significantly higher flow of charge than anchoring via a hydrogen bond.",
-      "published": "2026-11-30T15:57:15Z",
-      "updated": "2026-11-30T15:57:15Z",
-      "categories": [
-        "physics.chem-ph",
-        "cond-mat.mtrl-sci"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41473v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41473v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41464v1",
-      "title": "AI-Q: Quadrature by Learned Reconstruction for the Material Point Method",
-      "authors": [
-        "Yupeng Jiang",
-        "Minchen Li"
-      ],
-      "summary": "The dual role of material points as carriers of constitutive history and quadrature sites couples the integration accuracy of the material point method (MPM) to the evolving particle distribution. This work introduces AI-assisted quadrature (AI-Q), a framework that separates these roles through constrained learning of a local stress-reconstruction operator. The central idea is to design reconstruction for the stress moments entering the discrete momentum balance, making the assembled internal forces the principal learning objective. Exact constant reproduction and soft affine consistency constrain the approximation, while auxiliary stress supervision regularizes modes left undetermined by force matching. The network uses the particle configuration to determine the coefficients that map particle stresses to quadrature points. Constitutive updates remain on the particles, and the same reconstruction principle applies to both full and cut cells. Numerical studies demonstrate reduced mean and high-percentile internal-force errors relative to conventional particle quadrature and classical reconstruction methods over mixed stress fields and particle configurations. These improvements carry through to the stress solution in boundary-value problems, while three-dimensional tests demonstrate compatibility with large deformation. By separating material representation from force integration, AI-Q provides a general alternative to particle quadrature and a systematic route to resolving the long-standing integration problem in MPM.",
-      "published": "2026-11-30T15:52:40Z",
-      "updated": "2026-11-30T15:52:40Z",
-      "categories": [
-        "physics.comp-ph",
-        "cs.CE",
-        "cs.LG",
-        "math.NA"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41464v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41464v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41441v1",
-      "title": "Shear No-Go Theorem and Poiseuille Focusing of Chiral Active Particles",
-      "authors": [
-        "Yating Wang",
-        "Hao Wu"
-      ],
-      "summary": "Chiral active particles are widely expected to separate laterally in shear flow, but the symmetry requirements for such a current remain elusive. We prove a strict no-go theorem for uniform linear shear: the angular speed is $π$ periodic while the transverse swimming velocity is antiperiodic, forbidding any net transverse displacement over a complete orientational cycle. Constant intrinsic spin and symmetric noise preserve this cancellation. We show that pressure-driven Poiseuille flow breaks this symmetry and generates a non-conservative focusing mechanism for mirror enantiomers. Crucially, this system exhibits a self-similar structure: despite the multi-parameter nature of the geometry and flow, the microscopic details undergo parameter decoupling and collapse into a single scaling combination. This yields a universal scaling law for the fixed-point position, $y_{*}^{(χ)} \\sim ω^{1/(n-1)}$, defining a universality class governed solely by the local curvature of the flow profile. A striking data collapse unifies various flow geometries and rates. An Ornstein--Uhlenbeck analysis provides the noise-limited bandwidth, while three-dimensional hydrodynamic calculations confirm the required even/odd chiral parity. These results establish predictive scaling laws and correct bounded-channel observables for chiral sorting.",
-      "published": "2026-11-30T15:45:09Z",
-      "updated": "2026-11-30T15:45:09Z",
-      "categories": [
-        "physics.flu-dyn",
-        "cond-mat.soft",
-        "cond-mat.stat-mech",
-        "physics.bio-ph",
-        "q-bio.BM"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41441v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41441v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41422v1",
-      "title": "Nature of exciton-lattice-spin coupling in the van der Waals antiferromagnet CrSBr",
-      "authors": [
-        "Luca Nessi",
-        "Francesco Gucci",
-        "Serena Bragadini",
-        "Khoa B. Le",
-        "Connor A. Occhialini",
-        "Andrea Iudica",
-        "Armando Genco",
-        "Ettore Carpene",
-        "Rupert Huber",
-        "Riccardo Comin",
-        "Marco Bernardi",
-        "Stefano Dal Conte",
-        "Giulio Cerullo"
-      ],
-      "summary": "The van der Waals antiferromagnet CrSBr has emerged as a prototypical platform to explore the interplay between excitons, magnons and lattice. In the presence of a canting magnetic field, the Cr-localized exciton X$_1$ acts as an optical probe of the magnetization precession, directly linking excitonic and magnetic degrees of freedom. Here, we extend this picture to the second exciton, X$_2$, by performing broadband transient reflectance spectroscopy on a bulk crystal. Resonant excitation shows that the photoexcited exciton population launches the spin waves. Tracking the central energies of both resonances, we find that the more delocalized X$_2$ is sensitive not only to the spin dynamics, but also to structural deformations. The ratio between the magnon-induced shifts of X$_2$ and X$_1$ exceeds its static, field-induced counterpart by up to one order of magnitude, revealing an additional lattice-mediated mechanism, periodically driven by the magnons, beyond the purely electronic picture established so far. First-principle calculations show that the out-of-plane hybridization of X$_2$ makes it a sensitive probe of the modulated interlayer distance. Our results clarify the origin of optically launched magnons in CrSBr and reveal a time-dependent exciton-spin-lattice coupling, opening new perspectives for magneto-optomechanics in van der Waals magnets.",
-      "published": "2026-11-30T15:37:40Z",
-      "updated": "2026-11-30T15:37:40Z",
-      "categories": [
-        "cond-mat.mes-hall"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41422v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41422v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41399v1",
-      "title": "Highly accurate first-principles models of molecular interactions",
-      "authors": [
-        "Alexander G. Donchev",
-        "Elizabeth Decolvenaere",
-        "Michael Bergdorf",
-        "Xinyi Guo",
-        "Rian C. Kormos",
-        "Ka-Hei Law",
-        "Amrut Nadgir",
-        "Andrei Osipov",
-        "Andrew G. Taube",
-        "John L. Klepeis",
-        "Michael P. Eastwood",
-        "David E. Shaw"
-      ],
-      "summary": "It is a longstanding challenge to develop first-principles models$\\unicode{x2014}$interaction potentials derived only from quantum mechanical data$\\unicode{x2014}$that can be used in molecular simulations to reliably predict condensed-phase properties to within experimental error. Here, by fitting to state-of-the-art quantum mechanical data extremely accurately, we develop first-principles models for eleven organic molecules and water, and determine their liquid-phase thermodynamic properties. Notably, close agreement with experiment is observed not only for pure liquids and mixtures but also for differences between isotopologues (including light and heavy water), which arise from nuclear quantum effects. We also find that the inclusion of an explicit many-body dispersion term in the models is critical for accurately predicting the properties of organic liquids, and at room temperature is substantially more important than nuclear quantum effects. Our results have substantial implications for future development of first-principles models, including machine-learned potentials.",
-      "published": "2026-11-30T15:28:01Z",
-      "updated": "2026-11-30T15:28:01Z",
-      "categories": [
-        "physics.chem-ph",
-        "cond-mat.mtrl-sci",
-        "cond-mat.stat-mech",
-        "physics.comp-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41399v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41399v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41391v1",
-      "title": "Onset of Ferromagnetic Order in Ising Chains",
-      "authors": [
-        "Qihang Wang",
-        "Zhiyi Li",
-        "Kun Chen",
-        "Zhiyuan Yao"
-      ],
-      "summary": "The onset of ferromagnetic order in one dimension reflects a competition between domain energy and entropy. For Ising chains with arbitrary translation-invariant, nonnegative, summable pair interactions, we establish a necessary and sufficient condition for an ordered phase at finite temperature: the energy required to reverse an interval of $N$ spins must be asymptotically bounded below by a positive multiple of $\\ln N$. When this energy is also asymptotically bounded above by a multiple of $\\ln N$, we prove that throughout the ordered phase the spontaneous magnetization is bounded below by a positive value proportional to the square root of the temperature, so that the magnetization jumps to a nonzero value at the critical temperature. This extends the proof of the magnetization jump beyond pointwise inverse-square bounds, to sparse and irregular interactions for which $r^2J(r)$ is unbounded.",
-      "published": "2026-11-30T15:22:08Z",
-      "updated": "2026-11-30T15:22:08Z",
-      "categories": [
-        "cond-mat.stat-mech",
-        "math-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41391v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41391v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41385v1",
-      "title": "Flow localization and rarefied gas flow in hierarchical porous aerogels",
-      "authors": [
-        "Prakul Pandit",
-        "Rucha Kunte",
-        "Marina Schwan",
-        "Cedric J. Gommes",
-        "Julia Kowalski",
-        "Ameya Rege"
-      ],
-      "summary": "Many aerogels exhibit a hierarchically porous morphology comprising of interconnected meso- and macropores. Gas transport in such microstructures occurs predominantly in the slip and transition regimes, where rarefaction effects are coupled to the multiscale pore geometry. This resulting structural heterogeneity challenges conventional analytical descriptions of permeability based on simplified geometric representations and a single characteristic length. In this paper, we investigate rarefied gas transport in aerogels by reconstructing their pore morphology using Gaussian random fields(GRFs), with the reconstructed microstructures calibrated against bulk density, nitrogen sorption and electron microscopy. The resulting structures are converted into pore networks for gas transport simulations incorporating the Beskok-Karniadakis rarefaction correction at the individual throat level. We show that mesopore-scale reconstructions underestimate experimentally measured permeabilities by more than an order of magnitude, whereas the proposed two-field GRF framework, explicitly accounting for hierarchical porosity, substantially improves predictive accuracy. Furthermore, gas transport is found to be concentrated within a sparse backbone of macropore throats, resulting in a flux-weighted Knudsen number more than an order of magnitude lower than its number-weighted counterpart. Bounds derived from the minimum-dissipation principle reveal that rarefaction-induced permeability enhancement is governed by a dissipation-weighted characteristic throat radius that exceeds the sorption-derived characteristic pore radius by more than an order of magnitude. Consequently, sorption-based estimates systematically overpredict rarefaction-induced permeability enhancement by attributing transport to surface-area-dominant mesopores rather than transport-controlling macropore throats.",
-      "published": "2026-11-30T15:21:05Z",
-      "updated": "2026-11-30T15:21:05Z",
-      "categories": [
-        "physics.flu-dyn",
-        "cond-mat.mtrl-sci",
-        "cond-mat.soft",
-        "cond-mat.stat-mech"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41385v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41385v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41352v1",
-      "title": "Partition-Resolved Self-Diagnosing Quantum Hall Arrays using Star-Mesh Topologies",
-      "authors": [
-        "DaVonne Henry",
-        "Dominick S. Scaletta",
-        "Tamar M. Padwa",
-        "Gretchen B. Ferguson",
-        "Evelyn E. Hopkins",
-        "Heather M. Hill",
-        "Dean G. Jarrett",
-        "David B. Newell",
-        "Albert F. Rigosi"
-      ],
-      "summary": "The use of quantized Hall array resistance standards requires verifying that element quantization has not broken down without exhaustive per-element testing. Here, a Sequential Precision Quantization Reliability criterion is extended to arbitrarily partitioned, subarray-resolved topologies. By mapping resistance deviations to non-uniform observation windows, two-terminal boundary verification is enabled. Epitaxial graphene devices are measured to provide practical knowledge for intuiting acceptable levels of confidence derived from the SPQR criterion. Furthermore, these analyses demonstrate that star-mesh configurations suppress the probability of undetected breakdown by several orders of magnitude, comfortably approaching or surpassing a proposed $5σ$ metrological threshold.",
-      "published": "2026-11-30T15:04:19Z",
-      "updated": "2026-11-30T15:04:19Z",
-      "categories": [
-        "cond-mat.mes-hall"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41352v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41352v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41340v1",
-      "title": "Validation of Physics-Informed Neural Networks in a One-Dimensional Magnetohydrodynamic Inverse Problem",
-      "authors": [
-        "T. D. Sandnes",
-        "L. Chen",
-        "D. P. Cummins",
-        "C. J. Davies",
-        "J. Li",
-        "P. W. Livermore"
-      ],
-      "summary": "Physics-informed neural networks (PINNs) provide a means of solving inverse problems by combining incomplete observations with governing equations to reconstruct the physical state of a system. We test this approach using a one-dimensional system of magnetohydrodynamic (MHD) Burgers' equations, in which counter-propagating Alfvénic fluctuations, driven at one boundary and reflected at the other, interact through nonlinear coupling between the velocity and magnetic fields to produce a continually evolving state. Using magnetic field measurements at a single boundary as the only time-dependent observations, we find that a basic PINN formulation fails to recover the interior dynamics. However, both the velocity and magnetic fields can be accurately reconstructed throughout the domain using a combination of methodological improvements: the SOAP optimiser, a SIREN architecture, dynamic loss-term weighting, and residual-based attention. Each method contributes cumulatively to reconstruction accuracy, with the higher-order optimiser playing a key role. Reconstruction errors increase with the number of driving frequencies and are lowest near the observed boundary. To test reconstruction with fewer constraints, we omit the boundary-condition loss term on the magnetic field gradient, finding that independently trained PINNs consistently converge towards closely matching, low-loss solutions that differ from the true system state. This highlights that repeatable PINN convergence and low loss values do not necessarily indicate successful recovery of the underlying system when training is under-constrained. This work demonstrates the potential of PINNs for reconstructing unobserved interior dynamics in MHD from boundary observations and provides a controlled testbed for validating and benchmarking methods for inverse problems.",
-      "published": "2026-11-30T14:59:15Z",
-      "updated": "2026-11-30T14:59:15Z",
-      "categories": [
-        "physics.comp-ph",
-        "cs.LG",
-        "physics.geo-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41340v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41340v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41332v1",
-      "title": "Clausius Second Law in Coupled Quantum Cavities: Heat Flows, but Temperatures Need Not Equalize",
-      "authors": [
-        "Alejandro M. F. Rivas",
-        "Eduardo G. Vergini",
-        "Leonardo Ermann",
-        "Gabriel G. Carlo"
-      ],
-      "summary": "Heat flows from hot to cold (Clausius second law) until temperatures equalize (equilibration). We test both in two one-particle quantum cavities in contact. For thermal and coherent initial states heat flows hot to cold, but temperatures need not equalize, in chaotic and integrable cavities alike, despite strong entanglement. An analytical model explains why: heat moves in quanta between level pairs, and equalization needs resonant Bell pairs, ensured by exchange symmetry without eigenstate thermalization. Detuning or dark states break these pairs, and a few-mode contact cannot restore them.",
-      "published": "2026-11-30T14:52:52Z",
-      "updated": "2026-11-30T14:52:52Z",
-      "categories": [
-        "quant-ph",
-        "cond-mat.stat-mech"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41332v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41332v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41300v1",
-      "title": "Knowledge Transfer from a Universal Interatomic Potential to a Universal Electron Density Model",
-      "authors": [
-        "Xin Chen",
-        "Xinyan Zhang",
-        "Duo Wang"
-      ],
-      "summary": "Energies and forces are available for far more atomic configurations than are reference electron densities. Can representations learned by a universal interatomic potential from this broader range of environments help a density model predict where charge moves under strain? We connect a frozen EqV3 OMat-G encoder to the EdenGNN-Uni electron-density decoder through a rotationally equivariant bridge, the Potential--Density Bridge (PxD-Bridge). EdenGNN-Uni supplies all teacher hidden states and density targets on 50,000 bulk structures, so transfer requires no new density-functional-theory density labels. {The teacher gives the lower mean total-density error on 965 held-out bulk crystals and for the unstrained and strained structures in the 100-crystal test. On all four held-out MoS$_2$ nanotubes, the student is more accurate.} The nontrivial test is the density response: all eleven transferred student variants predict the strain-induced charge redistribution more accurately on average. For the student in which both the bridge and decoder are continued during distillation, the mean redistribution error, normalized by the total valence-electron count, decreases from 0.739$\\%$ for EdenGNN-Uni to 0.691$\\%$, with the PxD-Bridge model more accurate on 63 of the 100 crystals. In a matched three-seed control, pretrained EqV3 gives a lower redistribution error than random EqV3 on 91 of the 100 crystals. Thus, energy-and-force pretraining can change how a distilled density model extrapolates under perturbation, allowing a student trained only to imitate its teacher to exceed that teacher on a response observable.",
-      "published": "2026-11-30T14:39:18Z",
-      "updated": "2026-11-30T14:39:18Z",
-      "categories": [
-        "physics.comp-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41300v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41300v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41262v1",
-      "title": "Janus Orientation-Controlled Charge Transfer and Absorptance-Weighted Solar-to-Hydrogen Efficiency in BX/WSTe Heterostructures",
-      "authors": [
-        "Khawla Chaoui",
-        "Warda Elaggoune",
-        "Mohamed Achehboune",
-        "Luc Henrard"
-      ],
-      "summary": "Solar-driven water splitting requires efficient light harvesting, favorable redox energetics, and interfacial charge separation. Here, we investigate Janus BX/WSTe (X = P, As) van der Waals heterostructures using first-principles calculations, focusing on the effects of Janus orientation on interfacial charge transfer and solar-to-hydrogen (STH) efficiency. Reversing the orientation of WSTe reverses the direction of interfacial electron transfer and modifies the electronic properties of the interface. BP/TeWS and BAs/SWTe exhibit characteristics consistent with possible direct Z-scheme pathways, whereas BAs/TeWS displays conventional type-II characteristics. Band-edge analysis identifies thermodynamically favorable conditions for overall water splitting at pH below 6.6 for BP/TeWS and between 3.7 and 8.1 for BAs/TeWS, while BAs/SWTe supports only hydrogen evolution under conventional aqueous conditions. By incorporating the calculated energy-dependent in-plane absorptance into AM1.5G solar-spectrum integrals, the theoretical STH efficiencies reach approximately 2.91\\% for BP/TeWS and 3.20\\% for BAs/TeWS, representing a reduction of approximately 91--92\\% relative to surface-potential-corrected full-absorption estimates. These findings demonstrate the importance of Janus orientation in controlling interfacial properties and of realistic optical absorptance in evaluating two-dimensional photocatalysts.",
-      "published": "2026-11-30T14:20:14Z",
-      "updated": "2026-11-30T14:20:14Z",
-      "categories": [
-        "cond-mat.mtrl-sci"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41262v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41262v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41234v1",
-      "title": "Orbit topology of clusters in active matter",
-      "authors": [
-        "Iman Abdoli",
-        "Marco Musacchio",
-        "Lorenzo Caprini",
-        "Hartmut Löwen"
-      ],
-      "summary": "Across living and synthetic active matter, energy-consuming units spontaneously organise into moving mesoscopic assemblies, commonly known as active clusters. Found in systems ranging from colloidal living crystals and migrating cell clusters to bacterial populations and robotic swarms, these assemblies sustain internal motion while following coherent collective trajectories. Here we introduce an orbit topology that classifies their collective motion, extending the use of topology in active matter beyond defects of ordered fields and topological excitations. We show that interacting active particles can spontaneously select topologically distinct closed trajectories, forming a discrete hierarchy of single- and multi-loop orbits characterised by an integer winding-based invariant. Self-aligning active particles under smooth anisotropic confinement provide a minimal realization, where activity couples mechanical deflections to propulsion, selecting distinct orbital sectors. Remarkably, the same invariant emerges in probability space: the centre-of-mass probability current develops one circulation cell per orbital loop, while real-space vorticity and enstrophy reveal a distinct internal organisation. Our results establish the self-sustained trajectory of a finite active assembly as a topological object and introduce a general framework for classifying active clusters through the topology of their collective motion.",
-      "published": "2026-11-30T14:06:23Z",
-      "updated": "2026-11-30T14:06:23Z",
-      "categories": [
-        "cond-mat.soft",
-        "cond-mat.stat-mech",
-        "physics.bio-ph"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41234v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41234v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41217v1",
-      "title": "Bootstrapping mixed correlators in the 3d $\\mathrm{O}(N)$ normal boundary universality class",
-      "authors": [
-        "Wenliang Li",
-        "Yuheng Yao"
-      ],
-      "summary": "We study the normal boundary universality class of the three-dimensional $\\mathrm{O}(N)$ model using the truncated bootstrap with $η$-minimization. This universality class is realized in spin systems by applying a symmetry-breaking field on the boundary and is closely related to the extraordinary-log transition in three dimensions. We separately consider bulk two-point functions involving the relevant $\\mathrm{O}(N)$ vector $φ_a$ and singlet $S$: $\\langleφ_aφ_b\\rangle$ for $N=6$, $\\langleφ_a S\\rangle$ for $N=2,3,4,5,6,8,10,12$, and $\\langle S S\\rangle$ for $N=1,2,3$. The analyses yield estimates of low-lying bulk and boundary scaling dimensions, as well as the coefficients in the conformal-block decompositions of these correlators. The results from the mixed correlator $\\langleφ_a S\\rangle$, together with those from $\\langleφ_aφ_b\\rangle$, allow us to further disentangle several low-lying bulk and boundary operator expansion coefficients. The results from $\\langle SS\\rangle$ and $\\langleφ_aφ_b\\rangle$ provide estimates for the ratio of the bulk OPE coefficients involving the subleading singlet. Combining our $N=6$ result from $\\langleφ_aφ_b\\rangle$ with previous results for $N=2,3,4,5$, we estimate the extraordinary-log stability threshold to be $N_c\\approx 5$, consistent with previous studies. We also compare the dependence of selected conformal data on $N$ with analytic large-$N$ predictions. These results further illustrate the utility of $η$-minimization for boundary bootstrap analyses without assuming positivity.",
-      "published": "2026-11-30T13:55:51Z",
-      "updated": "2026-11-30T13:55:51Z",
-      "categories": [
-        "hep-th",
-        "cond-mat.stat-mech",
-        "cond-mat.str-el"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41217v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41217v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41206v1",
-      "title": "The Fe-S-O ternary phase diagram and inner-core formation in Mars",
-      "authors": [
-        "Xiaowei Wang",
-        "Zepeng Wu",
-        "Chen Gao",
-        "Liangrui Wei",
-        "Tianqi Wan",
-        "Zhen Zhang",
-        "Renata M. Wentzcovitch",
-        "Yang Sun"
-      ],
-      "summary": "The composition and structure of a possible solid inner core in Mars remain uncertain. Here we combine free energies calculated using a machine-learning interatomic potential with experimental constraints to construct a ternary Fe-S-O phase diagram under Martian core conditions. The phase diagram predicts that B1-structured FeO crystallizes first across the proposed Martian core compositions, with higher sulfur contents lowering the oxygen threshold for its crystallization. The modeled phase boundaries and seismically inferred liquid-core densities suggest two possible scenarios, with sinking FeO forming an inner core directly or buoyant FeO accumulating beneath the core-mantle boundary before a mixed Fe + FeO inner core could form during further cooling. These results provide a thermodynamic basis for understanding the formation and structure of a possible Martian inner core.",
-      "published": "2026-11-30T13:49:53Z",
-      "updated": "2026-11-30T13:49:53Z",
-      "categories": [
-        "cond-mat.mtrl-sci",
-        "astro-ph.EP"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41206v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41206v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41175v1",
-      "title": "Phase behavior of two-dimensional star-polymer solutions with tunable attraction",
-      "authors": [
-        "Reyhaneh A. Farimani",
-        "Christos N. Likos"
-      ],
-      "summary": "We analyze the phase behavior of two-dimensional concentrated solutions of star polymers both in athermal solvents and in solvents of varying quality employing recently-derived, accurately parametrized pair interaction potential [R.A.Farimani and C.N.Likos, Macromolecules 58, 11827 (2025)]. By combining an analytical, self-consistent harmonic approximation with renormalization-group calculations, we draw the phase boundaries of the solid phase, demonstrating that it occupies a finite region in the density-temperature phase diagram of star polymers, displaying re-entrant melting at high densities. For athermal star polymers, a lowest crystallization functionality $f_c \\cong 12.7$ is established, below which solutions remain liquid at all concentrations. The analytical results are in quantitative agreement with computer simulations, which establish a two-step, KTHNY-melting scenario via an intervening hexatic phase. Liquid-gas binodals have been calculated by means of Gibbs Ensemble Monte Carlo simulations. We establish that for star functionality $f = 15$, the solid phase disappears at supercritical temperatures but for $f = 20$ the extrapolated liquid-gas and liquid-solid phase boundaries cross, suggesting a possible triple point.",
-      "published": "2026-11-30T13:34:07Z",
-      "updated": "2026-11-30T13:34:07Z",
-      "categories": [
-        "cond-mat.stat-mech"
-      ],
-      "abstractURL": "https://arxiv.org/abs/2611.41175v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41175v1",
-      "score": 0.0
-    },
-    {
-      "arxivID": "2611.41167v1",
-      "title": "Holographic p-wave magnetism: finite-wavevector order and odd-parity electron spectra",
-      "authors": [
-        "Wen-Yu Wen"
-      ],
-      "summary": "We construct a finite-density gauge/gravity model in which a neutral spin triplet orders at nonzero wavevector and generates an odd-parity electronic spin response. A momentum-dependent double-trace deformation favors finite-wavevector order, while a probe Dirac doublet determines the retarded self-energy of a hybridized electron band. For one set of couplings, the source-free circular branch emerges at $T_N/μ=0.2880$ and $Q_N/μ=0.8767$ and has lower grand potential than the normal state at all sampled temperatures. The longitudinal laboratory-frame spectra obey $A_s(ω,k)=A_{-s}(ω,-k)$, even in the presence of dissipation. Near onset, numerical exponents of $0.4997$, $0.5008$ and $1.0001$ for the condensate, static exchange and representative spin polarization confirm distinct square-root and linear onsets, the latter consistent with vector chirality. At $T=0.649T_N$, the Hermitian spin-mixing scale at zero generalized momentum changes from $0.0445μ$ to $0.0707μ$ between $ω/μ=-0.2$ and $0.2$; dispersive ridges persist across the Fermi level. A separate exact lattice benchmark explains the coexistence of reconstruction, a spin node and gapless bands. The result links spontaneous finite-wavevector order to a dynamical odd-parity electron self-energy within a probe-limit model. It captures qualitative features of EuSi, but neither establishes global magnetic stability nor reproduces its material-specific reconstruction energies or transport.",
-      "published": "2026-11-30T13:29:53Z",
-      "updated": "2026-11-30T13:29:53Z",
+        "Emanuele Di Salvo",
+        "Jacopo De Nardis",
+        "Dirk Schuricht"
+      ],
+      "summary": "We investigate entanglement growth after a global quantum quench in integrable field theories using a form-factor expansion of branch-point twist fields. Resonant processes generate the linear growth of half-line entropies, while interference between particle-number sectors produces oscillatory corrections. A determinant representation enables a complete resummation of the terms responsible for linear growth. This approach provides a microscopic derivation of entanglement dynamics in interacting integrable theories and a route to quantitative descriptions of out-of-equilibrium many-body systems.",
+      "published": "2026-12-01T18:54:48Z",
+      "updated": "2026-12-01T18:54:48Z",
       "categories": [
         "cond-mat.str-el",
         "hep-th"
       ],
-      "abstractURL": "https://arxiv.org/abs/2611.41167v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41167v1",
+      "abstractURL": "https://arxiv.org/abs/2612.02423v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02423v1",
       "score": 0.0
     },
     {
-      "arxivID": "2611.41166v1",
-      "title": "Non-equilibrium dynamics of fractionalization in a fractal spin liquid",
+      "arxivID": "2612.02414v1",
+      "title": "Optopiezo-anomalous Hall effect: Diagnosing altermagnets",
       "authors": [
-        "Shi Feng",
-        "Johannes Knolle",
-        "Willian M. H. Natori"
+        "Mohsen Yarmohammadi",
+        "James K. Freericks",
+        "Jairo Sinova"
       ],
-      "summary": "Nonstandard geometry reshapes both the nature of fractionalized quantum matter and how it can be observed. We show that the Kitaev model on a dual Sierpinski gasket supports a gapless chiral spin liquid, and its fractionalization and topology can be revealed via quench dynamics starting from simple product states. Destructive interference on the fractal lattice prevents flux-bound zero modes' hybridization, preserving the topology of fractionalized Majorana fermions despite initial states' extensive self-generated gauge-flux disorder. Products of chiral three-spin states can therefore access the chiral topology without resolving many of the fluxes or preparing the many-body ground state. The fractal geometry and the initial states' definite total spin parity yield a closed parton representation of corner-spin correlations, revealing sharp chiral edge dynamics and the long-time memory from Majorana corner modes. These complementary signatures connect the topology of fractionalization in fractal spin liquids to experimentally accessible spin dynamics from trivial initial states.",
-      "published": "2026-11-30T13:29:33Z",
-      "updated": "2026-11-30T13:29:33Z",
+      "summary": "Beyond ARPES, distinguishing a two-dimensional $d$-wave altermagnet from a collinear antiferromagnet remains a challenge: both have zero net magnetization, and with an out-of-plane Néel vector neither shows an anomalous Hall effect, so transport alone cannot separate them. We propose here a new optically switched, piezo-electrically read-out fingerprint of altermagnetism, termed optopiezo-anomalous Hall effect (OPAHE). We show that in a Rashba film pumped by phase-locked light at frequencies $ω$ and $2ω$, a shear strain changes the Hall voltage of a current-carrying sample. In a continuum model, at leading order in $1/ω$, the two-frequency light switches on the OPAHE in the $d$-wave altermagnet and leaves it zero in the antiferromagnet; in planar $g$- and $i$-wave altermagnets a single beam suffices. In an exact lattice model of the $d$-wave altermagnet, a single linearly polarized beam tilted from the crystal axes is enough, and the antiferromagnetic response vanishes exactly; under two frequencies the antiferromagnetic response is finite but smaller than the altermagnetic one by about the ratio of photon energy to bandwidth. Unlike the nonlinear Hall signal of a Berry-curvature dipole, the OPAHE is linear in the current and locked to the strain and to the optical pumping.",
+      "published": "2026-12-01T18:51:16Z",
+      "updated": "2026-12-01T18:51:16Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02414v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02414v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02399v1",
+      "title": "Graphene as a Backbone for Global Phase Coherence in Disordered Superconductors",
+      "authors": [
+        "Ron Nordman",
+        "Irina Volotsenko",
+        "Partha Sarathi Banerjee",
+        "Boris Minkovich",
+        "Ilya Goykhman",
+        "Efrat Shimshoni",
+        "Aviad Frydman",
+        "Amit Keren"
+      ],
+      "summary": "Disordered superconductors near the superconductor-insulator transition possess fragile global phase coherence. Unlike previous transport studies, we measure supercurrents in pristine disordered indium oxide and hybridized with graphene, using a thermodynamic probe. We observe enhanced $T_c$ despite equal stiffness at low temperatures, persistent currents where pristine films cannot sustain them, and increased barriers to collective phase slips, indicating suppression of phase fluctuations. These findings identify graphene as a two-dimensional backbone that stabilizes global phase coherence.",
+      "published": "2026-12-01T18:44:35Z",
+      "updated": "2026-12-01T18:44:35Z",
+      "categories": [
+        "cond-mat.supr-con"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02399v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02399v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02398v1",
+      "title": "Integrable Halperin fractional quantum Hall edges beyond free theory",
+      "authors": [
+        "Zihan Zhou",
+        "Chen Bai",
+        "Yuqi Li",
+        "Biao Lian",
+        "Xiao Wang"
+      ],
+      "summary": "We reveal the integrability of the interacting chiral edge field theories of two families of Halperin fractional quantum Hall states, which can be mapped to an affine Gaudin field theory. This establishes the first intrinsically interacting integrable theory of chiral topological edge states that is scaling invariant but not a conformal field theory. We prove the existence of infinitely many mutually commuting local conserved charges, and construct an algebraic Bethe ansatz solution for the field theory. Using Bethe ansatz, we further derive the dynamical structure factor for the charge density response, which is related to the bulk topological order via a sum rule. In the infinitely long edge limit, the structure factor admits an analytical expression as a function of the energy-to-momentum ratio, which is nonzero only in a finite interval of velocities. Using the $ν=4/3$ fractional quantum Hall edge as a benchmark, we numerically verified the machine-precision agreement between the conformal-basis exact diagonalization and the Bethe ansatz. We further show that the Bethe ansatz allows high-efficiency approximate calculation of the structure factor using only a small number of Bethe eigenstates, which goes beyond the calculability of exact diagonalization. Possible probe of the structure factor via capacitive microwave spectroscopy is also briefly discussed.",
+      "published": "2026-12-01T18:43:12Z",
+      "updated": "2026-12-01T18:43:12Z",
       "categories": [
         "cond-mat.str-el",
-        "cond-mat.dis-nn",
-        "quant-ph"
+        "hep-th",
+        "math-ph"
       ],
-      "abstractURL": "https://arxiv.org/abs/2611.41166v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41166v1",
+      "abstractURL": "https://arxiv.org/abs/2612.02398v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02398v1",
       "score": 0.0
     },
     {
-      "arxivID": "2611.41160v1",
-      "title": "Peak of fidelity susceptibility is controlled by stiffness of perturbation",
+      "arxivID": "2612.02396v1",
+      "title": "Differential Transcendence and Non-Holonomicity of the Three-Dimensional Ising Model",
       "authors": [
-        "Jakub Pawłowski",
-        "Lev Vidmar",
-        "Marcin Mierzejewski",
-        "Patrycja Łydżba"
+        "Jinzheng Li",
+        "Yuqi Li",
+        "Yidi Qi",
+        "Hao-Yu Sun"
       ],
-      "summary": "The fidelity susceptibility quantifies the sensitivity of energy eigenstates to perturbations. It can develop a peak signaling the breaking of integrability and the onset of ergodic behavior. It was proposed that this peak exhibits maximal divergence with system size for integrability-preserving perturbations, a phenomenon known as maximal chaos, while it is absent for integrability-breaking ones. However, these two classes of perturbations have never been sharply defined, and examples that challenge this classification have also been reported in the literature. Here, we provide a simple argument showing that the height of the peak is proportional to the stiffness of a perturbation in the integrable limit. Since the stiffness corresponds to the mean of squared diagonal matrix elements, its value is determined by the projection of a perturbation onto local integrals of motion. We establish that maximal chaos is observed for local perturbations, for which this projection does not vanish in the thermodynamic limit. We further demonstrate that other local perturbations can exhibit arbitrary intermediate behaviour between maximal divergence and absence of a peak. We support our argument with numerical simulations of the XXZ spin chain with next-nearest-neighbor interactions, using a systematically constructed set of local perturbations.",
-      "published": "2026-11-30T13:26:42Z",
-      "updated": "2026-11-30T13:26:42Z",
+      "summary": "We establish differential-algebraic obstructions for the zero-field nearest-neighbor Ising model on the simple cubic lattice. For equal transverse couplings, cyclotomic poles exclude algebraic PDEs in squared hyperbolic-tangent coordinates at high temperature, and extremal droplets exclude algebraic ODEs in the transverse Boltzmann variable at low temperature. Both obstructions hold for the reduced and full pressures and their exponentials over rational function fields. At isotropic high temperature, reduction modulo two and a cyclic Igusa tower establish non-holonomicity of both partition functions per site. Over the rational function field, the internal energy and its first derivative are algebraically independent, as are each pressure and its first two derivatives. Both pressures, both partition functions, the energy and the reduced pressure derivative are individually algebraically transcendental over globally meromorphic functions. D-finiteness of the isotropic pressures remains open.",
+      "published": "2026-12-01T18:41:40Z",
+      "updated": "2026-12-01T18:41:40Z",
       "categories": [
-        "quant-ph",
+        "hep-th",
+        "cond-mat.stat-mech",
+        "cond-mat.str-el",
+        "hep-lat",
+        "math-ph"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02396v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02396v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02384v1",
+      "title": "Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization",
+      "authors": [
+        "Tsung-Han Tsai",
+        "Xuanyu Zhou",
+        "Qingxiao Wang",
+        "Luke Suter",
+        "Chenyu Wang",
+        "Aaron Hardy",
+        "Tien Khee Ng",
+        "Yang Liu",
+        "Michael Eller",
+        "Stephanie Liu",
+        "Connor S. Bailey",
+        "Chunbo Zhang",
+        "Matthias Muehle",
+        "Jung-Hun Seo",
+        "Boon S. Ooi",
+        "Katherine Fountaine",
+        "Vincent Gambin",
+        "Zhenqiang Ma"
+      ],
+      "summary": "Diamond has attracted significant attention for high-performance electronic devices owing to its exceptional electrical and thermal properties. However, integrating diamond with other wide-bandgap semiconductors remains challenging due to lattice and thermal-expansion mismatches. Although diamond/GaN p-n diodes have previously been demonstrated through semiconductor grafting using an ultrathin Al2O3 interfacial layer, their performance was limited by significant elemental interdiffusion at the heterointerface and high on-resistance associated with a non-optimized p-type contact, accompanied by relatively low forward current density and pronounced J-V hysteresis. Here, we demonstrate enhanced diamond/GaN p-n diode performance through interfacial engineering using an ultrathin Al2O3/SiNx bilayer and a reduced bonding thermal budget. Compared with our previous work, the fabricated diodes exhibit a higher (22 times) rectification ratio, increased (29 times) forward current density, reduced (40 times) specific on-resistance, and negligible J-V hysteresis. Structural characterization further reveals a more clearly defined diamond/GaN interface with reduced elemental interdiffusion. These results demonstrate the importance of interfacial engineering for improving the performance of grafted diamond/GaN heterojunction devices.",
+      "published": "2026-12-01T18:35:09Z",
+      "updated": "2026-12-01T18:35:09Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02384v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02384v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02362v1",
+      "title": "Fate of the Green's function zeros in Mott antiferromagnets",
+      "authors": [
+        "Francesco Valerio Servilio",
+        "Carl Lehmann",
+        "Lorenzo Del Re",
+        "Lorenzo Crippa",
+        "Alessandro Toschi",
+        "Giorgio Sangiovanni"
+      ],
+      "summary": "Mott insulators are phases of matter in which the spectral gap is not a consequence of the Pauli principle but of the strong electrostatic repulsion. In the paramagnetic phase, the Mott gap is intrinsically linked to in-gap Green's function zeros, whose role has been recently studied in connection to the violation of the Luttinger theorem and to topology in interacting systems. Yet, it is less clear whether these features play a role in the thermodynamically stable phases at low temperatures, often characterized by long-range orders. Here, we answer this question by studying the antiferromagnetic phase of a Hubbard model with high coordination number and large interaction, unveiling the existence of an emerging energy scale below the Néel temperature, down to which isolated in-gap zeros persist in the long-range ordered phase.",
+      "published": "2026-12-01T18:17:57Z",
+      "updated": "2026-12-01T18:17:57Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.supr-con"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02362v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02362v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02339v1",
+      "title": "Direct tracking finds no light-induced slowing of carbon nanotube diffusion in water",
+      "authors": [
+        "Yining Gan",
+        "Qi Pan",
+        "Steve Granick"
+      ],
+      "summary": "Light has been reported to slow the diffusion of single-walled carbon nanotubes in water by up to 50%, an effect attributed to quantum friction between excitons and water. The main evidence came from fluorescence correlation spectroscopy. Here we track nanotubes of the same product directly, both shorter nanotubes (ca. 1 micrometer long, whose orientations are blurred at our frame rate) and longer nanotubes (ca. 2 micrometers long, whose orientations are resolvable). For the shorter nanotubes, after removing the bias from intensity-dependent detection, the diffusion coefficient changes over a twentyfold range of intensity are zero within the statistical uncertainty, 0.2 plus/minus 0.5% per kW cm-2 (estimate plus/minus SE). This is inconsistent with the decrease of at least 1.6% per kW cm-2 implied by the reported dependence. For the longer nanotubes, tracked over a two-fold range of intensity, we find no significant change in translational or rotational diffusion when the intensity is increased or decreased.",
+      "published": "2026-12-01T18:04:51Z",
+      "updated": "2026-12-01T18:04:51Z",
+      "categories": [
+        "cond-mat.soft",
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02339v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02339v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02278v1",
+      "title": "Hydrodynamic diffusive correlations in the integrable Non-Linear Schrödinger equation",
+      "authors": [
+        "Maciej Łebek",
+        "Miłosz Panfil",
+        "Alvise Bastianello"
+      ],
+      "summary": "Hydrodynamics yields quantitative predictions for propagation of correlations in many-body nonlinear systems, based on few universal ingredients such as conservation laws and symmetries. Although in integrable systems the Euler (ballistic) scale dominates correlation functions, the next-to-leading diffusive scale is also determined by hydrodynamics, precisely generalized hydrodynamics (GHD) or the complementary approach of soliton gases. In this work, we study diffusive scale correlation functions in the repulsive (defocusing) classical non-linear Schrödinger equation, validate such hydrodynamic predictions with ab initio microscopic numerical data and discuss their relevance for realistic photonic experiments.",
+      "published": "2026-12-01T17:33:55Z",
+      "updated": "2026-12-01T17:33:55Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.quant-gas",
+        "nlin.SI",
+        "quant-ph"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02278v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02278v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02265v1",
+      "title": "SO(3)-Covariant Formulation and Identifiability Limits in Powder-Averaged Magnetic Small-Angle Neutron Scattering",
+      "authors": [
+        "Michael P. Adams"
+      ],
+      "summary": "Magnetic small-angle neutron scattering (SANS) from powders is experimentally well established, yet the theoretical foundations for rigorous inverse inference remain underdeveloped. Physically intuitive interpretations can therefore appear compelling even when their underlying assumptions are not identifiable by the data. In this Letter we formulate a unified forward description of powder-averaged magnetic SANS using the most general Hermitian jointly $\\mathrm{SO}(3)$-covariant magnetic correlation tensor, parameterized by three spectra, $Γ_{\\perp}(q)$, $Γ_{\\parallel}(q)$, and $Γ_{\\times}(q)$. The Halpern--Johnson projection retains only $Γ_{\\perp}(q)$ and $Γ_{\\times}(q)$, which determine all ideal purely magnetic SANS observables, while orientational averaging can independently map different texture ensembles onto the same correlation tensor. The complete forward description thereby allows one to distinguish the stages at which information is lost and non-identifiability arises. Motivated by previous micromagnetic SANS studies, we derive the closed-form spectra for the sphere-supported affine magnetization class and construct distinct orientation distributions and magnetization textures with identical magnetic SANS observables. Consequently, even the complete set of ideal purely magnetic SANS cross sections cannot determine the full magnetic correlation tensor, establish orientational uniformity, or uniquely identify the underlying texture without additional model assumptions.",
+      "published": "2026-12-01T17:27:52Z",
+      "updated": "2026-12-01T17:27:52Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02265v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02265v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02244v1",
+      "title": "Sampling the melting point with nested sampling: insights into the transition and finite-size effects",
+      "authors": [
+        "Vincent G. Fletcher",
+        "Livia B. Pártay"
+      ],
+      "summary": "We investigate the effect of system size and the $h_\\mathrm{min}$ cell shape restriction parameter on the thermodynamic property predictions calculated from nested sampling. By systematically studying the effects using a range of Embedded Atom Method (EAM) potentials, we provide an assessment of the specific impact to the accuracy of nested sampling compared to large-scale Molecular Dynamics (MD) simulations. The analysis acts as guidance for parameter choices in nested sampling, particularly for studies sampling the isothermal-isobaric ($NPT$) ensemble.",
+      "published": "2026-12-01T17:13:59Z",
+      "updated": "2026-12-01T17:13:59Z",
+      "categories": [
         "cond-mat.stat-mech"
       ],
-      "abstractURL": "https://arxiv.org/abs/2611.41160v1",
-      "pdfURL": "https://arxiv.org/pdf/2611.41160v1",
+      "abstractURL": "https://arxiv.org/abs/2612.02244v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02244v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02204v1",
+      "title": "Spectral gap, stability, and $\\mathbb{Z}_2$ topological order for triangular-lattice Rokhsar-Kivelson and Moessner-Sondhi quantum dimer models",
+      "authors": [
+        "Yuanda Xu"
+      ],
+      "summary": "We prove that the standard Moessner-Sondhi quantum dimer model $H_{\\rm MS}(t,V)$ on the triangular lattice has a gapped $\\mathbb{Z}_2$ topological liquid phase. On even-area tori of bounded aspect ratio, at the Rokhsar-Kivelson point $V=t$, every topological sector contains exactly one non-frozen component of the 4-cycle flip graph, of uniform weight $1-O(e^{-cN})$; all other components are frozen staggered singletons. The 4-cycle RK dynamics has a volume-independent spectral gap on each liquid branch, and the liquid RK states inherit local topological quantum order and the $\\mathrm{Rep}\\,D(\\mathbb{Z}_2)$ sector structure. For every fixed small $λ=(t-V)/t>0$ and large volume, $H_{\\rm MS}$ has four ground states split by $O(te^{-cL})$, a gap $t\\min\\{g,aλN\\}$ above them, and a uniformly gapped quasi-local path to the $\\{4,6,8\\}$ reference liquid. These results combine an analytic theory of the $\\{4,6,8\\}$-cycle Kenyon-Remila RK Hamiltonian with exact integer/SAT certificates. For the $\\{4,6,8\\}$ model with general positive flip rates we prove, without computer assistance, a uniform torus gap, fourfold degeneracy and LTQO, a gap on fat domains, open-ball perturbative stability, and a complete classification of strict-cone superselection sectors as $\\mathrm{Rep}\\,D(\\mathbb{Z}_2)$, excluding the double-semion phase. Code and certificates: doi:10.5281/zenodo.24704072.",
+      "published": "2026-12-01T16:52:28Z",
+      "updated": "2026-12-01T16:52:28Z",
+      "categories": [
+        "cond-mat.str-el"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02204v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02204v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02200v1",
+      "title": "NeXus as a Community Standard for Data Interoperability in Experimental Materials Science",
+      "authors": [
+        "Markus Kühbach",
+        "Lukas Pielsticker",
+        "Rubel Mozumder",
+        "Florian Dobener",
+        "Carola Emminger",
+        "Ron Hildebrandt",
+        "Sherjeel Shabih",
+        "Aaron S. Brewster",
+        "Peter C. Y. Chang",
+        "Herbert J. Bernstein",
+        "Benjamin Watts",
+        "Ray Osborn",
+        "Pete R. Jemian",
+        "Fernan Saiz",
+        "Wout de Nolf",
+        "Paul A. Millar",
+        "Tanmay Kulkarni",
+        "Giannis Koumoutsos",
+        "Michael Krieger",
+        "Berfin Güner",
+        "Martin Aeschlimann",
+        "Ralph Ernstorfer",
+        "Mark Greiner",
+        "Marius Grundmann",
+        "Tamás Haraszti",
+        "Walid Hetaba",
+        "Lauri Himanen",
+        "Tommaso Pincelli",
+        "Laurenz Rettig",
+        "Markus Scheidgen",
+        "Chris Sturm",
+        "José A. Márquez",
+        "Sandor Brockhauser",
+        "Claudia Draxl",
+        "Christoph T. Koch",
+        "Heiko B. Weber"
+      ],
+      "summary": "Research data platforms implementing the FAIR principles are essential for artificial intelligence-driven research. To realize their full potential, researchers should be provided with a unified approach for processing highly structured data. To this end, data model standards that are both domain-specific and widely adopted are sought. As a seed, we take NeXus, a trusted international (meta)data standard, so far limited to neutron, X-ray, and muon science. We report on broadening NeXus to provide state-of-the-art data models and workflows for core techniques of experimental materials science as well as on the introduction of new capabilities to embrace modern data concepts. Furthermore, we describe the integration of NeXus into the NOMAD platform, where scientists or machines can work with experimental and theory data from diverse sources. The updated NeXus-based workflow fundamentally changes how researchers work with their experimental data, uniting semantic rigor, efficient use, and data interoperability within their scientific community.",
+      "published": "2026-12-01T16:50:39Z",
+      "updated": "2026-12-01T16:50:39Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02200v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02200v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02188v1",
+      "title": "Multicanonical Monte Carlo ensemble growth of atomistic peptide chains",
+      "authors": [
+        "Graziano Vernizzi",
+        "Adam K. Nijhawan",
+        "Kevin L. Kohlstedt"
+      ],
+      "summary": "We extend the multicanonical Monte Carlo ensemble-growth method presented in [Phys. Rev. E 101, 021301(R) (2020)] to atomistically resolved peptide chains in continuous three-dimensional space. Molecular conformations are generated through successive amino acid addition, sampling residue-specific rotational degrees of freedom while preserving prescribed molecular geometry. At each stage of growth, a population of chains of equal length is constructed through a stochastic replication procedure designed to produce a flat population histogram in the joint space of energy and a structural coordinate. The resulting joint density of states provides access to both thermodynamic and structural properties over a range of temperatures through standard Boltzmann reweighting, without requiring separate simulations at each temperature. We also develop a cooperative implementation in which multiple processes contribute to the estimation of a common density of states and the construction of a shared molecular ensemble. The proposed method thus combines atomistic molecular modeling with the advantages of nondynamical, multicanonical ensemble-growth sampling within a unified statistical-mechanical framework.",
+      "published": "2026-12-01T16:42:41Z",
+      "updated": "2026-12-01T16:42:41Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "physics.chem-ph"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02188v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02188v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02180v1",
+      "title": "Shape-Engineered Field-Free Voltage-Controlled Magnetic Tunnel Junction Entropy Source",
+      "authors": [
+        "Jordan Athas",
+        "Eleonora Raimondo",
+        "Christian Duffee",
+        "Noraica Davila Melendez",
+        "Jordan A. Katine",
+        "Giovanni Finocchio",
+        "Pedram Khalili Amiri"
+      ],
+      "summary": "Compact physical random number generators are important for hardware security, probabilistic algorithms, and emerging unconventional computing systems. Voltage-controlled magnetic tunnel junctions (V-MTJs) offer a route to low-energy, time-gated entropy generation, but previous implementations required externally applied magnetic fields, limiting integration into scalable on-chip arrays. Here we demonstrate that V-MTJ nanopillar shape can replace external magnetic biasing, enabling a magnetic-field-free V-MTJ entropy source through engineered in-plane shape-induced anisotropy. By patterning perpendicularly magnetized V-MTJs into an 80 x 40 nm elliptical geometry, we introduce a uniaxial in-plane anisotropy that modifies the voltage-driven relaxation pathway during energy barrier suppression. Simulations show that the elliptical geometry reaches symmetric stochastic switching faster and at lower voltage than circular devices, while supporting field-free precessional dynamics that are absent in the circular geometry. Experimentally, 20 pairs of elliptical and circular devices, fabricated in close proximity on the same wafer, show that elliptical devices produce lower bitstream bias under identical field-free pulsing conditions. Combined with a lightweight linear-feedback shift-register-inspired conditioning circuit, the elliptical devices achieve 97% accuracy on the NIST SP 800-22 statistical test suite. The measured bitstreams provide probabilistic computing performance comparable to pseudorandom generators while substantially reducing the estimated transistor count.",
+      "published": "2026-12-01T16:35:58Z",
+      "updated": "2026-12-01T16:35:58Z",
+      "categories": [
+        "physics.app-ph",
+        "cond-mat.mes-hall"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02180v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02180v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02177v1",
+      "title": "Interfacial water solvates electrons in narrow-band 2D materials",
+      "authors": [
+        "Hao Lu",
+        "Jacques Mandriota",
+        "Mikołaj J. Gawkowski",
+        "Benjamin X. Shi",
+        "Venkat Kapil",
+        "Erik G. C. P. van Loon",
+        "Malte Rösner",
+        "Nikita Kavokine"
+      ],
+      "summary": "Interfaces between liquids and 2D materials are central to energy storage, nanofluidic and electrochemical systems. A liquid is usually assumed to act on a material's electrons only through static screening. Yet polar liquids such as water are far from static, hosting charge fluctuations at terahertz frequencies. Here, we show that water can solvate the frontier-orbital electrons of 2D materials, turning coherent band transport into correlated dynamics of \"hydropolarons\". Combining a field theory of the liquid-electron system with quantum embedding, we establish two solvation regimes. At strong coupling, electrons self-trap and hop between sites following Marcus electron-transfer theory; at much weaker coupling, a transient form of solvation persists, characterized by slow and correlated charge dynamics. Integrating molecular dynamics and first-principles downfolding into this framework, we predict transient solvation at the water-$\\rm Nb_3Br_8$ interface, and strong solvation in moiré transition-metal dichalcogenides: in a $\\rm WSe_2/WS_2$ heterobilayer at room temperature, water turns bad-metallic transport into hopping of solvated electrons. Our results establish liquids as a dynamic handle on the correlated electronic properties of 2D materials, and bridge correlated electron physics with electrochemistry and nanofluidics.",
+      "published": "2026-12-01T16:35:28Z",
+      "updated": "2026-12-01T16:35:28Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.str-el"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02177v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02177v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02163v1",
+      "title": "The Bose Metal - A Quantum Critical Phase",
+      "authors": [
+        "Alex Levchenko",
+        "Haiwen Liu",
+        "Chandra Varma"
+      ],
+      "summary": "The Bose metal, a phase with $h/2e$ flux quantization but with zero superfluid stiffness, occurs between the superconducting and the insulating phases at low temperatures in a variety of two-dimensional compounds as a function of disorder or magnetic field. It has a temperature independent electrical conductivity much larger than that of its normal state, zero observed Hall, and as discovered recently a zero Nernst effect but a finite thermopower. We show that these are properties of a critical phase of a generalized quantum xy model in which the fluctuations have the Planckian $F(ω/T)$ form. Such fluctuations exist only in a quantum-critical regime of the model in the pure limit but persist over a region of parameters in the presence of quenched disorder. Fermions and vortices are frozen in such a phase and the current carriers and fluctuations are due to a form of instantons, which have been called warps. A renormalization group analysis of the model with disorder gives the conditions for such a realization. The properties mentioned above of this phase are calculated and a few more are predicted; among them are a thermopower $\\propto T \\ln(ω_c/T)$ which is independent of the current relaxation rate and a Lorenz ratio $1/4$ of the Sommerfeld value.",
+      "published": "2026-12-01T16:29:47Z",
+      "updated": "2026-12-01T16:29:47Z",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.str-el"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02163v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02163v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02162v1",
+      "title": "Nernst Collapse and Finite Thermopower in a Phase-fluctuating Bose Metal",
+      "authors": [
+        "Dong Qiu",
+        "Qi Feng",
+        "Yudian Yao",
+        "Tianjie Zhou",
+        "Yehao Guo",
+        "Huiqin Ma",
+        "Yuqing Liu",
+        "Yang Wang",
+        "Peng Li",
+        "Junxi Duan",
+        "Haiwen Liu",
+        "Chao Yang",
+        "Chandra M. Varma",
+        "Yanrong Li"
+      ],
+      "summary": "Decoherence in superconducting systems limits device performance and remains central to understanding the pseudogap and anomalous metallicity near quantum criticality. Recent experiments have identified an elusive Bose metal near the superconductor-insulator transition, in which Cooper pairs survives after longrange phase coherence is lost. Yet the responsible decoherence mechanism remains experimentally unresolved because multiple coexisting low-energy excitations can contribute to the resistive response. Here we isolate the decoherence channel of the Bose metal through thermoelectric measurements on nanopatterned YBa2Cu3O6.9 films. Across a broad range of normal state resistance and magnetic field, the Nernst signal collapses upon cooling, breaking the vortex-dominated Nernst-magnetoresistance scaling observed at higher temperatures. The complete transport fingerprint-finite longitudinal resistance and thermopower but vanishing Hall and Nernst responses-consistently rule out mobile vortices, amplitude fluctuations, and pair breaking as the dominated decoherence channel. These findings instead align with phase decoherence driven by temporal phase slips, known as instantons. Our work provides a transport strategy for distinguishing temporal phase fluctuations from vortex dynamics and places strict experimental constraints on microscopic theories of the bosonic anomalous metal.",
+      "published": "2026-12-01T16:29:35Z",
+      "updated": "2026-12-01T16:29:35Z",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.mes-hall"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02162v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02162v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02134v1",
+      "title": "Dyson-Schwinger equation studies of neutron star matter: Roles of vertex corrections and momentum dependence of renormalization functions",
+      "authors": [
+        "Zhao-Kun Yang",
+        "Jie Huang",
+        "Hao-Fu Zhu",
+        "Guo-Zhu Liu"
+      ],
+      "summary": "Dyson-Schwinger equations provide a nonperturbative field-theoretical framework to incorporate quantum many-body effects in dense matter beyond conventional relativistic mean-field theory. In a recent work, this framework was adopted to investigate the influence of nuclear quantum many-body effects on the equation of state of neutron stars, where the momentum dependence of renormalization functions $A_{0,1,2}(p_0,|\\mathbf{p}|)$ and the vertex corrections to the nucleon self-energy were omitted. Those calculations gave rise to predictions broadly consistent with astrophysical observations but tended to yield overly large neutron-star radii and excessively high tidal deformabilities, in part due to the lack of a self-consistent core-crust treatment. To quantify the uncertainties from such approximations and improve the theoretical description, here we relax both simplifications and solve the coupled equations of $A_{0,1,2}(p_0,|\\mathbf{p}|)$ with full frequency-momentum dependence together with the lowest-order vertex corrections. We refit the parameters of quantum hadrodynamics models, constrained by the empirical saturation properties of nuclear matter. We furthermore implement smooth matching between the core and realistic crust equations of state. With the resulting unified equation of state, we compute the mass--radius relation of neutron stars and the tidal deformability $Λ_{1.4}$. Our theoretical results are in reasonable agreement with astrophysical observations. In particular, our models produce neutron-star radii compatible with the extremely small radius ($R \\approx 10.4\\,\\mathrm{km}$) of the recently observed ultra-low-mass neutron star HESS J1731-347 ($M \\approx 0.77\\,M_\\odot$). Remarkably, the same models support a maximum neutron-star mass up to $M_{\\mathrm{TOV}} \\approx 2.5\\,M_\\odot$, which can accommodate all currently known massive neutron stars.",
+      "published": "2026-12-01T16:13:28Z",
+      "updated": "2026-12-01T16:13:28Z",
+      "categories": [
+        "nucl-th",
+        "astro-ph.HE",
+        "cond-mat.str-el"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02134v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02134v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02124v1",
+      "title": "A partitioned BEM-FEM framework for fluid-structure interaction of flexible hydrofoils",
+      "authors": [
+        "Luca Cattarossi",
+        "Max Firmbach",
+        "Matthias Mayr",
+        "Andrea Mola",
+        "Alexander Popp",
+        "Marco Paggi"
+      ],
+      "summary": "This article presents a fluid-structure interaction (FSI) solver based on a partitioned coupling approach for studying the behavior of three-dimensional lift-generating bodies, such as wings and hydrofoils. The solver has been specifically developed for the early stages of the design process, which require rapid evaluations of the fluid-dynamic forces generated by each tested shape. To this end, the fluid model is based on quasi-potential flow theory. The resulting problem, governed by the Laplace equation and featuring nonlinear boundary conditions, is discretized in space using the Boundary Element Method (BEM) and in time using the backward Euler scheme. The structural domain is modeled using linear elasticity, discretized in space via the Finite Element Method (FEM), and advanced in time using a one-step-$θ$ method. Data exchange between the BEM and FEM grids of the two solvers is managed through the open-source library preCICE for multiphysics surface coupling. Within the coupling framework, field interpolation between the fluid and solid grids is combined with implicit fixed-point iterations and acceleration techniques to enhance the robustness and convergence of the overall procedure. Numerical results obtained for benchmark cases from the literature confirm the stability and efficiency of the coupled FSI solver, with accuracy comparable to that of reference Navier--Stokes models.",
+      "published": "2026-12-01T16:06:42Z",
+      "updated": "2026-12-01T16:06:42Z",
+      "categories": [
+        "math.NA",
+        "cs.CE",
+        "physics.comp-ph",
+        "physics.flu-dyn"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02124v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02124v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02122v1",
+      "title": "Rupture Times of Fluctuating Thin Liquid Films: A Stochastic Stuart-Landau Approach",
+      "authors": [
+        "Toby Kay",
+        "Serafim Kalliadasis"
+      ],
+      "summary": "Thin-film rupture time dictates the dynamics of a host of nanoscale applications involving dewetting and droplet formation. At the nanoscale, rupture is strongly influenced by molecular-level thermal fluctuations. This study investigates fluctuation effects in nanoscale liquid films close to criticality. By applying a multiple-scales, weakly nonlinear analysis to the stochastic thin-film equation, we derive a stochastic Stuart-Landau equation that governs the amplitude of the dominant critical mode. Following the primary instability, the rapid growth of this critical mode triggers the onset of rupture, which is defined by the amplitude exceeding a critical threshold. Utilising first-passage time theory for stochastic processes, we obtain a closed-form analytical expression for the mean rupture time. Fully nonlinear simulations of the stochastic thin-film equation validate our analytical framework, demonstrating excellent agreement across the critical regime.",
+      "published": "2026-12-01T16:06:02Z",
+      "updated": "2026-12-01T16:06:02Z",
+      "categories": [
+        "physics.flu-dyn",
+        "cond-mat.stat-mech"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02122v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02122v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02093v1",
+      "title": "Exact diagonalization of the 331, 33311, and cyclic Halperin states in quantum wells of finite width",
+      "authors": [
+        "Sankar Das Sarma"
+      ],
+      "summary": "We use exact diagonalization on the sphere to study the Halperin fractional quantum Hall states of GaAs multilayers, including the finite width of each quantum well. For double wells at half filling we obtain the range of layer separation, well width, and carrier density where the ground state is well described by the 331 state. For the trilayer sample of a recent experiment reporting a fractional quantum Hall state at filling 5/7, we find that the ground state at the experimental parameters has a large overlap with the 33311 state. We also consider a four-component state with cyclic correlations among the components, and find that it has a small overlap with the ground state of four parallel wells, and a large overlap when the first and the last components interact like neighbors.",
+      "published": "2026-12-01T15:51:06Z",
+      "updated": "2026-12-01T15:51:06Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.str-el"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02093v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02093v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02092v1",
+      "title": "Surface-Bulk Topology of Bloch Points",
+      "authors": [
+        "Yuri Tikhonov",
+        "Anna Razumnaya",
+        "Oleg A. Tretiakov",
+        "Dmitrii Naidenko",
+        "Boris Khesin",
+        "Igor Lukyanchuk"
+      ],
+      "summary": "Modern three-dimensional magnetic imaging has made it possible to reconstruct the complex organization of magnetic textures in finite magnetic particles. A fundamental question is how the experimentally accessible magnetization field at the particle surface constrains the field structure in its interior. Here, using the Poincaré-Hopf approach, we derive general surface-bulk relations for finite magnetic particles with arbitrary topology and boundary magnetization, including Bloch points located both in the volume and at the surface-isolated magnetization singularities carrying three-dimensional topological charge. The resulting topological balance is expressed entirely through locally identifiable surface characteristics and connects the global topological constraint with local Bloch-point morphology across different physical regimes. As a practical consequence, one can infer the net charge of hidden Bloch points and the range of their possible morphologies directly from surface data, without reconstructing the complete 3D magnetization field.",
+      "published": "2026-12-01T15:51:05Z",
+      "updated": "2026-12-01T15:51:05Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.mes-hall"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02092v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02092v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02086v1",
+      "title": "Gravitational angular response of a spin and topological matter through quantum optics and the magnetic field",
+      "authors": [
+        "Han Zhao",
+        "Karyn Le Hur"
+      ],
+      "summary": "A topological spin-1/2 can be realized in engineered quantum circuits through a radial magnetic field in correspondence with topological materials. We introduce a coupling to a cavity adding then quantum fluctuations effects in the longitudinal component of the magnetic field. We introduce relations showing why the result of those quantum fluctuations is topological and measurable through the induction of a radiative field in a resonant cavity when driving the spin state from north to south on the Bloch sphere and when applying an electric field on the lattice to measure the quantum Hall response. We find an interesting topological gravitational response in particular in the strong light-matter coupling limit linked to the cavity dynamics. The methodology can be applied to a spin array through applications in quantum energy, magneto-optic and magneto-electric relations.",
+      "published": "2026-12-01T15:49:15Z",
+      "updated": "2026-12-01T15:49:15Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "hep-th",
+        "quant-ph"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02086v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02086v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02085v1",
+      "title": "An approach to characterise dynamics and extract space and time coherence without object tracking or identification, the example of flocking: m2DDM",
+      "authors": [
+        "Finn Dawson",
+        "Oscar de Wit",
+        "Joseph Hansell",
+        "Alessandro D'Attanasio",
+        "Francesca Di Cecio",
+        "Pietro Cicuta"
+      ],
+      "summary": "Processing a video stream by Differential Dynamic Microscopy (DDM) allows to recover the intermediate scattering function, which provides a basic characterisation of the dynamics in a sample. A previous extension of DDM, multi-DDM, probed the dynamics as a function of the sample `volume' and was shown to extract the lengthscale of dynamical coherence. It worked well on systems where the dynamical agents have a reference position, such as motile cilia oscillators. However, as shown here, one needs to move beyond multi-DDM to characterise coherence lengths in the context of moving agents. We develop a further extension of DDM, multi-multi-DDM (m$^2$DDM), demonstrating that it can extract flock size (the characteristic size of regions that have persistent direction of motion). m$^2$DDM is based on the idea that one needs to calculate the intermediate scattering function systematically across subsets of both the sample area (`tiles' of the image frames) and of the length of averaging time. The latter is a new concept for DDM, which we refer to as `episode' within the full video `movie'. Within each tile and episode, the degree of flocking is assessed by analysing the directional anisotropy of motion. m$^2$DDM demonstrates the power of this analysis pipeline on synthetic data showing flocking:Flock size is recovered in a process free of user intervention, segmentation or other image processing. We discuss the use of both autoencoders and direct features in re-extracting model parameters from m$^2$DDM output. We validate here the approach with simulated data, and propose that m$^2$DDM will be an extremely powerful data reduction approach to video, unbiased and preserving the physics of the dynamics.",
+      "published": "2026-12-01T15:48:45Z",
+      "updated": "2026-12-01T15:48:45Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.soft"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02085v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02085v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02067v1",
+      "title": "Paramagnon-induced triplet superconductivity in three- and two-dimensional Fermi liquids: self-energy suppression of the pairing scale",
+      "authors": [
+        "Sankar Das Sarma"
+      ],
+      "summary": "We solve the frequency-dependent Eliashberg problem for spin-triplet pairing mediated by Stoner-enhanced paramagnons in a three-dimensional Fermi liquid, using the full Lindhard response and retaining the normal self-energy generated by the same interaction. The goal is to determine what the conventional paramagnon paradigm predicts for the transition temperature when nothing is fitted to experiment. We find that the normal-state renormalization, which enters with a larger spin weight than the triplet pairing kernel, suppresses the transition temperature by many orders of magnitude, that the suppression cannot be undone by enlarging the frequency window of the pairing equation, and that the transition temperature passes through a maximum as the magnetic instability is approached. We then work out what the same structure implies in two dimensions, with rhombohedral graphene as the application, and show that the ingredients controlling the suppression in three dimensions are present or stronger there, and that the parabolic-band paramagnon supplies no p-wave attraction in two dimensions at any frequency.",
+      "published": "2026-12-01T15:39:56Z",
+      "updated": "2026-12-01T15:39:56Z",
+      "categories": [
+        "cond-mat.supr-con"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02067v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02067v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02062v1",
+      "title": "Yang-Lee zeros in machine learning: speciation and collapse in generative diffusion models",
+      "authors": [
+        "McKinley K. Paul"
+      ],
+      "summary": "Yang and Lee showed that phase transitions are signaled by zeros of the partition function that approach the physical axis in the thermodynamic limit. Later work showed that the way in which the zeros approach the axis gives the order of the transition. However, partition-function zeros have not been located for any statistical-mechanics model of machine learning. Biroli and coworkers showed that the backward trajectories of a generative diffusion model on a two-class Gaussian mixture, with the exact empirical score, pass through two transitions: speciation, at which a trajectory commits to a class, and collapse, at which it commits to a single training image and can no longer generalize. This work presents the first computation of the zero loci of these transitions in complex diffusion time, thus extending Yang-Lee analysis to models of learning. For speciation, the joint density of $N$ cloned backward trajectories, introduced here, is shown to be identical to the partition function of the Curie-Weiss magnet and thus shares its well-known zero locus. These zeros approach the real axis along $45^\\circ$ rays, identifying speciation as a second-order transition. The rays also follow from K.C. Lee's two-phase cumulant expansion of the zero condition, which was developed for first-order transitions and is here extended to a second-order transition. For collapse, the training point on which a trajectory ends competes with a time-parameterized random energy model (REM) formed by the rest of its class, as found by Biroli and coworkers. The zeros show that collapse, which heralds the onset of memorization, is a first-order transition. Furthermore, its leading zero determines the width of the memorization regime at the finite training-set size conditions relevant to real diffusion models.",
+      "published": "2026-12-01T15:38:30Z",
+      "updated": "2026-12-01T15:38:30Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.dis-nn"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02062v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02062v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02045v1",
+      "title": "Extending Differential Dynamic Microscopy (DDM) to the continuum",
+      "authors": [
+        "Finn Dawson",
+        "Oscar de Wit",
+        "Joseph Hansell",
+        "Pietro Cicuta"
+      ],
+      "summary": "Differential dynamic microscopy (DDM) is a video analysis technique to obtain the intermediate scattering function (ISF) of a system. The ISF characterises the dynamics in the system. DDM is typically applied to video data, up to now limited to experiments carried out with optical microscopes. One of the key features of DDM as a video analysis method is that it does not require image segmentation, it is largely agnostic to what is in the image, and to how the image appears. In the case of an image composed of well defined particles, it is possible to extract dynamics from identifying and tracking the particles - DDM is not required. This would also be the `knowledge' in a computer simulation of particle movements. In both cases the positions would be known to high precision, typically with sub-pixel localisation experimentally, and to numerical accuracy in simulations. We develop here some techniques for data analysis that build on the DDM concept of analysing the signal in `difference images', applying this to the case of numerical simulations of a simple model of persistent motions and flocking, demonstrating a rapid data analysis to determine the mean square displacement. This is useful in two ways. Firstly, simulating a system and seeing what is recovered by DDM can be an essential validation of applying DDM to experimental data. Secondly, the tools presented here (developing DDM to the continuum situation) are a stepping stone to extending DDM to the study of spatio temporal coherence, and measuring flock sizes, which is presented as a companion paper.",
+      "published": "2026-12-01T15:33:32Z",
+      "updated": "2026-12-01T15:33:32Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.soft"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02045v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02045v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02037v1",
+      "title": "Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane",
+      "authors": [
+        "Simon Gravelle",
+        "David Beyer",
+        "Mariano Brito",
+        "Alexander Schlaich",
+        "Christian Holm"
+      ],
+      "summary": "The 1H-NMR relaxation rates of molecular systems can be computed from all-atom molecular dynamics simulations, providing essential support for experimental measurements. In a previous publication, we showed that these rates can also be obtained from coarse-grained simulations, provided that the positions of the spin carriers are reconstructed before the calculation. However, reconstructed trajectories often exhibit limitations, such as the omission of high-frequency motions and modified interatomic distances, whose impact on NMR observables remains poorly quantified. Here, we address this gap by applying an analytical reverse coarse- graining scheme based on the equilibrium configuration of a single propane molecule to reconstruct atomistic details from a united-atom model. The resulting NMR relaxation rates are compared to a reference all-atom model, and the signal is decomposed into intra- and intermolecular contributions to isolate reconstruction effects. We find that the error in the total R1 induced by reverse coarse-graining is at most a few percent for the propane systems considered here, owing to a partial cancellation between intra- and intermolecular contributions; the individual components deviate more strongly, up to 15 % for the intramolecular contribution at 100 K. This error arises from two combined effects: changes in typical interatomic distances due to the reconstructed structure, and slight shifts in the characteristic correlation times of the molecular dynamics. Our findings suggest that reverse coarse-graining provides a reliable route to NMR relaxation rates for small molecules and motivate future work on larger, more complex systems where reconstruction errors are expected to increase.",
+      "published": "2026-12-01T15:32:02Z",
+      "updated": "2026-12-01T15:32:02Z",
+      "categories": [
+        "physics.chem-ph",
+        "physics.comp-ph"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02037v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02037v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02030v1",
+      "title": "A Variational Lattice Boltzmann Approach to Quantum Computational Fluid Dynamics: Platform, Error Budget, and Verification",
+      "authors": [
+        "Madhava Syamlal",
+        "Carter Copen",
+        "Prakash Saini",
+        "Sankaran Sundaresan",
+        "Benjamin P. Hall"
+      ],
+      "summary": "High-fidelity Computational Fluid Dynamics (CFD) on classical computers is limited by memory and data movement. Quantum computers offer a different trade: a flow field on N grid points can be held in log_2 N qubits. Whether this compact representation can yield a faster solver is an open question. This paper reports the status of one approach, Variational Quantum Computational Fluid Dynamics (VQCFD), which casts the Lattice Boltzmann Method (LBM) as a hybrid quantum-classical computation. We describe QubitFlux, a platform that hosts VQCFD solvers and runs an OpenFOAM-compatible case on classical, simulated-quantum, and quantum-hardware backends. The solver studied here holds each distribution function as M cosine modes and needs no optimizer. We also introduce a nine-level error budget that lets the errors of a quantum CFD solution be switched on one at a time, and apply it to plane Couette flow on a 4x4 lattice on simulated-quantum backends. For this case, the reformulation reproduces classical LBM to machine precision, and with an exact state preparation the representation error is at round-off. In contrast, the sampling error from a finite number of repetitions (shots) per circuit accumulates along the trajectory: at 10^5 shots per circuit, the velocity error after 100 steps is about 10%. Simulated device noise adds a bias that takes the solution past a pre-specified acceptance threshold within five steps. For this case the solver also has a cheap classical counterpart, so the case is a testbed, not a route to advantage. Quantum advantage is realizable only if both errors are under control, the mode count grows slowly enough with N, the quantities of interest stay few as N grows, and the representation has no classical counterpart of similar cost. We claim none here. The results establish a verified baseline, a platform, and a method for measuring progress toward advantage.",
+      "published": "2026-12-01T15:30:31Z",
+      "updated": "2026-12-01T15:30:31Z",
+      "categories": [
+        "quant-ph",
+        "physics.comp-ph",
+        "physics.flu-dyn"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02030v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02030v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02026v1",
+      "title": "Polarization-mediated attraction from quasiperiodic geometry",
+      "authors": [
+        "Hyeonsoo Song",
+        "YouYoung Joung",
+        "SungBin Lee"
+      ],
+      "summary": "We demonstrate that quasiperiodic geometry alone can generate attractive pairing interactions and stabilize superconductivity, without the unit-cell inhomogeneity required for polarization-mediated attraction in corresponding periodic lattices. Using a monatomic Ammann-Beenker (AB) quasicrystal with uniform hopping, we develop a self-consistent real-space semiclassical polarization model incorporating induced atomic dipoles and nonlinear valence-charge redistribution in response to localized test electrons. The quasiperiodic arrangement of atoms produces spatially varying polarization responses and overlaps between polarization clouds, giving rise to an inhomogeneous landscape of coexisting attractive and repulsive intersite interactions. Incorporating these emergent interactions into self-consistent real-space Bogoliubov-de Gennes (BdG) calculations, we find a spatially inhomogeneous superconducting state with site-dependent pairing amplitudes and local critical temperatures, while retaining global superconducting stiffness characterized by a finite superfluid weight. Our results establish quasiperiodic geometry as an intrinsic source of polarization-mediated attraction and demonstrate that superconductivity can emerge without additional atomic or hopping inhomogeneity.",
+      "published": "2026-12-01T15:27:52Z",
+      "updated": "2026-12-01T15:27:52Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.supr-con"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02026v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02026v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02024v1",
+      "title": "Quantifying Electronic, Thermal, and Photonic Contributions to the Spatiotemporal Dynamics of Amorphous Silicon Thin Films",
+      "authors": [
+        "Anton Kyrylenko",
+        "Matthew Y. Sfeir"
+      ],
+      "summary": "Understanding the microscopic optoelectronic properties of amorphous semiconductors is essential to improve their applicability in photovoltaic and photoelectrochemical devices. Time-resolved optical methods can provide high-throughput, contactless probing of charge carrier relaxation and transport by detecting transient changes in a material's optical constants. However, amorphous semiconductors in the thin film limit pose several challenges that preclude a straightforward interpretation of transient data since they exhibit enhanced thermal effects due to non-radiative decay of charge carriers and electromagnetic interference effects that modulate the initial carrier distribution. Here, we use hydrogenated amorphous silicon (a-Si:H) as a model system to develop a transferable model capable of separating electronic, thermal, and photonic contributions to the ultrafast optical response of amorphous semiconductor films. In addition to carrier recombination, our model accounts for progressive carrier localization in time and thermally driven changes to electronic structure near the absorption edge, allowing us to properly extract the temporal and depth-resolved evolution of charge carriers. We use this approach to quantify the carrier dynamics in a 233 nm thin film with strong interference effects and determine that both higher-order recombination and carrier diffusion lead to homogenization of carrier density within 100 ps. This addresses long-standing uncertainties concerning the dominant order and rate of recombination in a-Si:H films.",
+      "published": "2026-12-01T15:25:48Z",
+      "updated": "2026-12-01T15:25:48Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "physics.app-ph",
+        "physics.optics"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02024v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02024v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.02009v1",
+      "title": "Positivity bounds and a certified crossover test for the spectral dimension from sampled random walks",
+      "authors": [
+        "Adam Faust"
+      ],
+      "summary": "The spectral dimension $d_s(t)=-2\\,d\\ln P/d\\ln t$ is read from the return probability $P(t)$ of a random walk. When $P(t)$ can only be sampled by walks, as for graphs that can be queried but not stored or experiments that count returns, its error bars need a guarantee. Because the return probability of a lazy walk is a positive mixture of decaying exponentials, linear programming over all such mixtures that fit a confidence box for the return counts bounds $d_s(t)$ with no smoothing bandwidth and no parametric curve; the coverage of these bands is measured, not certified. A global test then declares a crossover only when every admissible mixture drops by more than a margin. For independent, uniformly started lazy walks on a connected undirected graph, with the number of walkers and the time grid fixed in advance, an exact Clopper-Pearson box and a certified check of off-grid measures make its false-declaration probability at most 5% at any number of walkers; for ensembles of geometries we evaluate a bootstrap box empirically, with no finite-sample guarantee. On products of cycles it declared a 2D-to-1D crossover in 1, 85 and 100 of 100 datasets at 8, 32 and 128 walkers per node, with no false declaration in 900 null datasets (the level itself is a theorem). In our crossover benchmarks, estimators with a persistent bias (a smoothing band, and the global fits common in triangulation studies) lose coverage as walkers are added; forward differences keep near-nominal coverage at these budgets and central differences undercover modestly. Limits: near the margin the procedures we tested made no detections up to 4096 walkers per node, the registered level bar there failed for lack of datasets, and the certified global test was not run. Where the operator is available, stochastic Lanczos quadrature was more efficient in our scale test.",
+      "published": "2026-12-01T15:15:09Z",
+      "updated": "2026-12-01T15:15:09Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "physics.data-an"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.02009v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.02009v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01960v1",
+      "title": "Interplay of buckling and spin-reorientation transitions in two dimensional flexible materials",
+      "authors": [
+        "K. A. Maslov",
+        "V. Yu. Kachorovskii",
+        "I. S. Burmistrov"
+      ],
+      "summary": "We study response of an elastic magnetic system---such as nanotube, nanoribbon, or two-dimensional flexible material---to external magnetic and elastic fields. We demonstrate that the strong coupling between elastic buckling modes and the magnetic moment of the system gives rise to several distinct phases, with transitions between them governed by external fields and exhibiting either first- or second-order character. We construct a general phase diagram featuring multicritical and tricritical points alongside a triple point surrounded by a region of cascaded magnetic hysteresis. We also investigate the effects of anomalous elasticity, which shifts the phase boundaries by an amount exhibiting power-law scaling with system size and temperature, and yields a power-law temperature dependence of the coercive magnetic field.",
+      "published": "2026-12-01T14:49:59Z",
+      "updated": "2026-12-01T14:49:59Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01960v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01960v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01954v1",
+      "title": "Surface Odd-Wave Magnetism",
+      "authors": [
+        "Jiangtao Yu",
+        "Jin Cao",
+        "Shifeng Qian",
+        "Zeying Zhang",
+        "Zhenxiang Cheng",
+        "Xiaotian Wang"
+      ],
+      "summary": "The $p$-wave magnets, characterized by zero magnetization and odd-parity nonrelativistic spin splitting (NSS), offer new opportunities for electronics and spintronics, yet their realization remains a challenge. Here we show that odd-wave magnetism can be realized at surfaces of noncollinear antiferromagnets with vanishing bulk NSS. The surface magnetism in coplanar and noncoplanar antiferromagnets is classified based on the parity of the surface NSS. In doing so, we enumerate the spin space groups (SSGs) that support surface odd-wave magnetism, including both coplanar and noncoplanar SSGs. The noncollinear antiferromagnets can also support surface magnetism with purely even parity or hybrid parity. Multiple types of surface magnetism with well-defined parity can emerge on different surfaces of a single material. The emergence of surface odd-wave magnetism is confirmed in the coplanar antiferromagnet CuSe$_{2}$O$_{5}$ and in a noncoplanar model system, both of which exhibit a leading order $p$-wave pattern of surface NSS. We also suggest 96 additional coplanar and 38 noncoplanar antiferromagnets as candidates for surface odd-wave magnetism. Our results extend the playground of $p$-wave magnetism and provide guidance for realizing unconventional surface magnetism in noncollinear antiferromagnets.",
+      "published": "2026-12-01T14:48:11Z",
+      "updated": "2026-12-01T14:48:11Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01954v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01954v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01947v1",
+      "title": "Effect of high strain-rate on the microstructure and microhardness of metastable austenitic steel 321: A case of the Taylor impact test",
+      "authors": [
+        "N. V. Melekhin",
+        "N. N. Berendeev",
+        "V. V. Balandin",
+        "A. M. Bragov",
+        "D. A. Zotov",
+        "A. V. Nokhrin",
+        "D. D. Kulagin",
+        "K. A. Rubtsova"
+      ],
+      "summary": "The microstructure and microhardness of austenitic steel 321 were studied after Taylor impact testing at velocities of 120-245 m/s. High-strain-rate (HSR) deformation was found to induce deformation twins in austenite grains, martensite formation, and refinement of delta-ferrite particles. Martensite formed at all tested velocities, whereas shear bands are observed only at the highest test velocity of 245 m/s. HSR deformation by Taylor impact test increased the hardness in the impact zone. The hardness of the steel in this zone reached 3780-3800 MPa and was comparable to that of ultrafine-grained steel. With increasing distance from the impact zone, the hardness varied in a non-monotonic manner, indicating the occurrence of dynamic recrystallization. The effect of annealing temperature on the hardness and microstructure of the steel was also investigated. Annealing at 600 and 700C did not lead to significant changes in the microstructure, whereas increasing the annealing temperature to 800C initiated recrystallization in all samples. Upon heating to 800C, pronounced softening of the deformed steel was observed in the impact zone. After recrystallization annealing, the steel tested at a velocity of 245 m/s exhibited the in the minimum hardness in the impact zone. It was shown that, at high strain rates, plastic deformation was localized predominantly near the impact zone, whereas at low strain rates, strain hardening occurred more uniformly throughout the sample volume. The temperature increase of the sample during impact at 245 m/s did not exceed 200C, while the local strain in the impact zone reached 70%. The parameters of the Johnson-Cook (JC) constitutive model were determined using a combined experimental and computational approach. The simulation results were compared with the measured microhardness distributions in the samples.",
+      "published": "2026-12-01T14:45:35Z",
+      "updated": "2026-12-01T14:45:35Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01947v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01947v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01931v1",
+      "title": "Potential of Secondary Electron Electron Beam-Induced Current (SEEBIC) for the Nanoscale Characterization of Supported and Porous Catalyst Materials",
+      "authors": [
+        "Nathalie Claes",
+        "Evgenii Vlasov",
+        "Robin Girod",
+        "Adrien Moncomble",
+        "Bas den Hartigh",
+        "Jochem van de Minkelis",
+        "Hendrik Van Dessel",
+        "Dirk E. De Vos",
+        "Matteo Monai",
+        "Bert M. Weckhuysen",
+        "Jo Verbeeck",
+        "Sara Bals"
+      ],
+      "summary": "Catalytic performance is intrinsically linked to the 3D organization of active phases, including their size, morphology, spatial distribution, accessibility, and interaction with the support. (Scanning) transmission electron microscopy ((S)TEM) is indispensable tool for characterizing catalyst materials at the nanoscale, but conventional electron microscopy images primarily provide only 2D projections of complex 3D structures. This can make it difficult to directly resolve surface morphology or structural features that overlap in projection. Access to this information is particularly important for supported and porous catalysts, where the 3D arrangement of active phases can determine their accessibility and catalytic behavior. Although secondary-electron (SE) imaging is traditionally associated with scanning electron microscopy, related information can also be obtained in a STEM, which offers the potential to combine surface-sensitive information with the high spatial resolution of STEM. In particular, secondary-electron electron-beam-induced current (SEEBIC) exploits the electrical current associated with SE emission to provide a surface-sensitive imaging signal, and enables to visualize nanoscale morphology and structural features that are difficult to access using conventional STEM. Here, we demonstrate the potential of SEEBIC for nanoscale characterization of catalyst materials across two challenging material classes: supported catalysts and porous materials. These results highlight SEEBIC as a powerful complementary approach to conventional electron microscopy methods, providing access to 3D structural information that is otherwise difficult to resolve in complex material systems.",
+      "published": "2026-12-01T14:40:30Z",
+      "updated": "2026-12-01T14:40:30Z",
+      "categories": [
+        "physics.app-ph",
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01931v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01931v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01923v1",
+      "title": "A protocol for determining SEI growth exponents, and a falsification test for anomalous transport",
+      "authors": [
+        "Conrard Giresse Tetsassi Feugmo"
+      ],
+      "summary": "Solid-electrolyte interphase (SEI) growth is usually summarised by a power law $d(t)\\sim t^{n}$, and values of $n$ below $\\tfrac12$ are read as evidence of anomalous transport, often modelled by a time-fractional Stefan problem in which $n=α/2$. We provide open tools to test such claims: confidence intervals that allow for the strong serial correlation of growth residuals (a block bootstrap calibrated by simulation); a calibrated Monte Carlo test of whether a record is a power law at all; and a falsification criterion for the fractional-Stefan class, which requires $n\\le\\tfrac12$. We apply them to coulometric titration time analysis (CTTA) of lithium metal against solid electrolytes. The residuals are strongly correlated (lag-one autocorrelation $0.981$ on the densest series), and the calibrated intervals are $3.1$ to $19$ times wider than the usual ones. Even so, two reasonable fitting conventions give non-overlapping $95\\,\\%$ intervals on three of nine series. Models without memory whose growth tends to exactly $\\sqrt{t}$ give apparent exponents from $0.10$ to $1.00$ over a realistic window, and two runs of the same condition differ by $0.119$, more than the whole $25\\to40\\,^{\\circ}$C effect ($0.004$). The criterion rules out the fractional-Stefan class on three of nine series, five if either convention may trigger it. One series, Li$_{10}$GeP$_2$S$_{12}$, allows a positive identification: its local slope falls from $1.002$ to $0.259$ ($p=0.001$), and an electron-transport-limited growth law predicts it better than a power law by a factor of $11.7$ at the deepest split, and by $1.7$ even at equal parameter count. To our knowledge this is the first identification of electron-transport-limited SEI growth at a lithium-metal/solid-electrolyte interface. An exponent should be reported with its fitting convention and a robust interval, and is not on its own evidence of a mechanism.",
+      "published": "2026-12-01T14:37:38Z",
+      "updated": "2026-12-01T14:37:38Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01923v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01923v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01911v1",
+      "title": "Influence of Organic-Chain Engineering on Phase Transition Thermodynamics and Phonon Dynamics in Mixed-Ligand 2D Perovskites",
+      "authors": [
+        "Ariel Nonato",
+        "Beatriz Sánchez Batalla",
+        "Manuel Molina-Muriel",
+        "Breogán Pato-Doldán",
+        "Rui Vilarinho",
+        "J. Agostinho Moreira",
+        "L. Claudia Gómez-Aguirre"
+      ],
+      "summary": "Here, we investigate the compositional series $(\\mathrm{DDA})_{2-n}(\\mathrm{OA})_n\\mathrm{CuCl}_4$ ($n = 2.0, 1.1, 1.0, 0.8, 0.5,$ and $0.0$), where DDA and OA denote the dodecylammonium and octylammonium cations, respectively, to establish how the organic-sublattice composition influences structural transformations, caloric properties, and lattice dynamics. Structural and calorimetric measurements reveal composition-dependent phase transitions accompanied by marked changes in transition enthalpy and entropy, providing insight into the order-disorder character of these transformations. Temperature-dependent Raman spectroscopy reveals distinct discontinuities in the frequencies and linewidths of selected phonons at the phase transitions, with particularly pronounced effects in compositions containing longer organic chains. Since phonon linewidth is inversely proportional to the characteristic phonon lifetime, these anomalies provide a microscopic fingerprint of the changes in lattice and molecular dynamics that accompany the structural transformations. The structural changes, transition entropy, and vibrational anomalies observed across the phase transitions are consistent with substantial conformational reorganization of the organic sublattice, supporting its important role in the order-disorder behavior of these materials. These results establish organic-chain composition as an effective molecular-level parameter for tuning phase transitions and thermal properties in layered hybrid perovskites.",
+      "published": "2026-12-01T14:28:34Z",
+      "updated": "2026-12-01T14:28:34Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01911v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01911v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01899v1",
+      "title": "Half-integer non-Abelian topological insulators",
+      "authors": [
+        "Hanchao Wu",
+        "Huisheng Xu",
+        "Luqi Yuan",
+        "Liang Jin"
+      ],
+      "summary": "Integer non-Abelian topological phases with inversion symmetry or related combined symmetries have expanded the scope of topological band theory; however, further exploration of non-Abelian topology without these symmetries has been hindered by non-quantized geometric phases arising from tangled Bloch bands. Here, we discover half-integer non-Abelian topological phases and develop a unified framework by treating a Hamiltonian and its inversion counterpart on equal footing. We demonstrate that the geometric phases of corresponding bands obey a quantized sum rule; the combined description admits an integer-valued topological characterization, whereas either Hamiltonian alone can exhibit half-integer topology associated with unpaired edge states. Through non-Hermitian analytic continuation, we reveal the geometric origin of half-integer topology and establish a gap-resolved bulk-boundary correspondence predicting the number of edge states in each band gap. Applying this framework to a tunable multiband lattice model, we demonstrate unique half-integer topological phenomena, including topological-phase-transition-induced switching of edge state localization and arrangement-dependent interface phenomena. Temporal-interface scattering provides signatures of these transitions. Our findings pave the way for the characterization and manipulation of half-integer non-Abelian topology, opening new opportunities for engineering topological matter.",
+      "published": "2026-12-01T14:25:00Z",
+      "updated": "2026-12-01T14:25:00Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01899v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01899v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01880v1",
+      "title": "Dielectric Engineering of Rashba Spin-Orbit Coupling at Oxide Interfaces",
+      "authors": [
+        "Janine Gückelhorn",
+        "Sergi Plana-Ruiz",
+        "Gyanendra Singh",
+        "Saul Estandia Rodriguez",
+        "Roger Guzman",
+        "Kapil Gupta",
+        "Fernando Gallego",
+        "Luis M. Vicente-Arche",
+        "Manuel Bibes",
+        "Jaume Gázquez",
+        "Gervasi Herranz"
+      ],
+      "summary": "Controlling spin-orbit interactions is essential for designing quantum and spintronic devices. Two-dimensional electron gases at oxide interfaces exhibit strong Rashba spin-orbit coupling driven by inversion symmetry breaking, providing a versatile platform for tuning these interactions. Existing strategies rely primarily on external electric fields or interface engineering, while the role of the host crystal properties has remained largely unexplored. Here, we demonstrate that the dielectric susceptibility of the host material offers a powerful route to control Rashba spin-orbit coupling. By enhancing the dielectric polarizability of SrTiO$_3$ through Ca substitution, we achieve a substantial increase in the Rashba coefficient. Four-dimensional scanning transmission electron microscopy reveals only minor changes in the interfacial lattice distortions across different Ca contents, supporting the central role of the host dielectric response. Our results establish dielectric engineering of the host material as a general strategy for tailoring spin-orbit interactions in oxide quantum materials.",
+      "published": "2026-12-01T14:18:47Z",
+      "updated": "2026-12-01T14:18:47Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01880v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01880v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01874v1",
+      "title": "Classes of metamaterials generated by recursive cell division",
+      "authors": [
+        "Alexei Vazquez"
+      ],
+      "summary": "The physical properties of metamaterials depend on a balance between their fine structure and their long-range features. Periodic lattices are stiff because straight lines of struts span them. Quasicrystals are ordered without being periodic. Scale-rich metamaterials are disordered and bend under load. We ask what classes of materials exist given the interplay between structural order and the alignment of struts into straight spanning lines. We generate material designs by recursive cell division. We cut each cell at a fraction $r_0$ of its length from one of its two ends. The value of $r_0$ sets the order class, but the rule that chooses the end determines the alignment class, and the alignment class determines the elasticity. As a corollary, the golden split gives two quasicrystals with the same Bragg peaks. Measured always from the same end, it is threaded by spanning lines and stretch dominated. Measured from the end that avoids crossings, it has a single spanning line and is bending dominated. In that case, for slender frameworks, the share of the stiffness carried by stretching vanishes as $T^{-1/2}$ with the number of cuts $T$. Beyond elasticity, waves of a scalar field on the wires follow the order class alone, whereas spin waves in magnetic wire networks depend on both classes.",
+      "published": "2026-12-01T14:15:14Z",
+      "updated": "2026-12-01T14:15:14Z",
+      "categories": [
+        "cond-mat.dis-nn",
+        "cond-mat.mtrl-sci",
+        "physics.app-ph"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01874v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01874v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01844v1",
+      "title": "A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs",
+      "authors": [
+        "Anna Katharina Picha",
+        "Stefan Boresch",
+        "Nils Morten Kriege",
+        "Esther Heid"
+      ],
+      "summary": "Geometric graph neural networks are widely applied to molecular systems, typically relying on local neighborhoods and a common message passing scheme across all distances. However, the distinct physical nature of short-range many-body effects and long-range behavior suggests using separate, distance-dependent representations. We propose a hybrid message passing framework combining equivariant local updates with scalar longer-range interactions. We evaluate the approach on molecular energy and force prediction tasks, analyzing the trade-off between accuracy and computational cost across cutoff configurations. Our results show that combining equivariant and scalar updates can achieve accuracy comparable to fully equivariant models while substantially reducing computational cost.",
+      "published": "2026-12-01T14:01:07Z",
+      "updated": "2026-12-01T14:01:07Z",
+      "categories": [
+        "cs.LG",
+        "physics.chem-ph",
+        "physics.comp-ph"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01844v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01844v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01838v1",
+      "title": "Co-Catalyst-Free Photocatalysis of Black High-Entropy Perovskite Rich in Intrinsic Oxygen Vacancies",
+      "authors": [
+        "Chenbo Gao",
+        "Jacqueline Hidalgo-Jiménez",
+        "Ho Truong Nam Hai",
+        "Chao Gao",
+        "Hui Huang",
+        "Kaveh Edalati"
+      ],
+      "summary": "High-entropy perovskites offer a versatile platform for photocatalyst design due to their compositional flexibility, entropy stabilization, and inherent lattice strain. Black oxides are also considered promising candidates for photocatalysis due to their large light absorbance and abundant active sites. However, the integration of high-entropy photocatalysts and black oxides remains unexplored. Here, we introduce a black high-entropy perovskite, (Sr1/2Ba1/2)(Ti1/3Fe1/3Sn1/3)O3, based on ABO3-type BaTiO3, and synthesize it via two routes: high-pressure torsion (HPT) and the sol-gel. The substitution of trivalent Fe3+ with a d5 electronic configuration in the tetravalent B sites creates intrinsic oxygen vacancies (5.5%) responsible for the black color and large light absorption. Both synthesis routes yield single-phase cubic perovskites with homogeneous elemental distribution, although the HPT-processed sample exhibits enhanced lattice strain, abundant grain boundaries, and a higher oxygen vacancy concentration. The black perovskite demonstrates co-catalyst-free photocatalytic hydrogen (H2) evolution from water (H2O) splitting (~20 times higher than reference BaTiO3) as well as carbon dioxide (CO2) reduction to carbon monoxide (CO) and methane (CH4), attributed to suitable band structure and abundant active sites. While the synthesis route influences the initial reaction kinetics, the overall photocatalytic yields remain similar between the two routes. This study establishes black high-entropy perovskites as promising catalysts for co-catalyst-free solar-to-fuel conversion.",
+      "published": "2026-12-01T14:00:04Z",
+      "updated": "2026-12-01T14:00:04Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01838v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01838v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01831v1",
+      "title": "Probing Site-Dependent Hybridization in h-BN/Pt(110): Nanoscale Interplay between Corrugation, Electronic States, and Work Function",
+      "authors": [
+        "Marco Thaler",
+        "Florian Mittendorfer",
+        "Erminald Bertel",
+        "Laerte L. Patera"
+      ],
+      "summary": "Strongly interacting hexagonal boron nitride (h-BN)/metal interfaces are characterized by hybridization between metal d states and N $p_z$ orbitals, often modulated by moire-induced corrugation, rendering the interaction site dependent. To date, this hybridization has been predicted by density functional theory (DFT) and probed experimentally only through spatially averaging techniques, which lack the lateral resolution to resolve differences across distinct moire regions. Here, the site-dependent interaction between monolayer h-BN and Pt(110) is investigated by combining scanning probe microscopy (SPM) and DFT. The h-BN/Pt(110) interface forms a moire superstructure with pronounced corrugation, causing a modulation of the Pt electronic states across the moire, consistent with an adsorbate-induced modification of the surface barrier. An antibonding Pt $d$-N $p_z$ hybrid state is resolved near the Fermi level ($E_\\mathrm{F}$) and is pushed above $E_\\mathrm{F}$ at strongly coupled sites, indicating partial charge transfer and local bond formation. Field-emission resonance spectroscopy reveals a spatially modulated work function for the h-BN-covered Pt(110) surface. These results provide the first site-resolved experimental observation of N $p_z$-metal $d$ hybridization at an h-BN/metal interface and identify a microscopic approach for engineering charge transfer and work-function landscapes in 2D adlayer/metal systems.",
+      "published": "2026-12-01T13:55:20Z",
+      "updated": "2026-12-01T13:55:20Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01831v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01831v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01805v1",
+      "title": "Thickness-dependent remnant polarization $P_{r}$ ($-P_{r}$) of LiNbO$_{3}$ thin films",
+      "authors": [
+        "Shengbo Song",
+        "Yuchen Zhang",
+        "Xudong Tong",
+        "Rui Yang",
+        "Meiyu Liu",
+        "Zhiyu Dong",
+        "Feng Gao",
+        "Fang Bo",
+        "Jingjun Xu",
+        "Guoquan Zhang"
+      ],
+      "summary": "We employed the positive-up-negative-down (PUND) measurement method and the Landau-Devonshire calculation (LDC) theory to investigate the thickness dependence of the remnant polarization $P_{r}$ ($-P_{r}$) of Z-cut congruent and 5 mol\\% MgO-doped lithium niobate (LN) thin films on low-resistivity silicon substrates (Au/LN/low-resistivity Si) with film thicknesses of 8--70 nm. Both experimental results and theoretical analysis indicate that the $P_{r}$ ($-P_{r}$) of LN thin films decreases gradually with decreasing film thickness. At a film thickness of 12 nm, the $P_{r}$ ($-P_{r}$) of both types of films remains above 30 $μ$C/cm$^{2}$, and the films retain good retention and endurance after $4\\times10^{8}$ polarization switching cycles, demonstrating their potential for the fabrication of ultrathin ferroelectric devices. At a film thickness of 8 nm, the $P_{r}$ ($-P_{r}$) drops rapidly to about 10 $μ$C/cm$^{2}$, and the films can no longer undergo polarization switching when the film thickness is thinner than 8 nm. In addition, through theoretical calculations, we found several substrate materials that outperform low-resistivity silicon, using these materials as substrates can significantly enhance the $P_{r}$ ($-P_{r}$) of LN thin films at thicknesses below 10 nm, providing a useful reference for future material fabrication and ferroelectric device design based on LN.",
+      "published": "2026-12-01T13:38:06Z",
+      "updated": "2026-12-01T13:38:06Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "physics.app-ph"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01805v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01805v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01754v1",
+      "title": "Self-consistent calculation of exciton binding energy and radiative decay time in CdSe/ZnTe type-II core/shell quantum dots",
+      "authors": [
+        "M. Kria",
+        "A. Radu",
+        "E. Feddi"
+      ],
+      "summary": "The difficulty in accurately calculating the recombination energy of electron/hole pairs confined in nanostructures is notorious. The main reason is the multi-dimensional spatial character of the excitonic interaction Hamiltonian. In this study we address the exciton problem in spherical core/shell quantum dots using an axisymmetric finite element model and a self-consistent iterative procedure. The excitonic binding energy and radiative recombination time were estimated based on the radii of the two semiconductor layers. The determining role of type-II confinement on the excitonic interaction in such structures is highlighted. The advantages and limitations of the self-consistent method are also discussed. The method presented here can be extended to any nanostructure with axial symmetry and without external fields or with fields applied along the direction of the symmetry axis.",
+      "published": "2026-12-01T13:06:04Z",
+      "updated": "2026-12-01T13:06:04Z",
+      "categories": [
+        "physics.comp-ph",
+        "cond-mat.mes-hall"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01754v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01754v1",
+      "score": 0.0
+    },
+    {
+      "arxivID": "2612.01748v1",
+      "title": "Resource competition and environmental filtering in microbial communities are shaped by the geometry of growth responses",
+      "authors": [
+        "Roberto Corral Lopez",
+        "Matteo Sireci",
+        "Jacopo Grilli",
+        "Miguel A. Muñoz"
+      ],
+      "summary": "Microbial abundance correlations reflect both resource competition and shared environmental forcing, complicating the inference of interactions from abundances. Here, we develop a stochastic consumer-resource model with fluctuating resource inflows and use timescale separation to obtain an analytically tractable effective description of species abundances. Near stable coexistence, we derive a general expression for abundance covariances and correlations in communities of arbitrary size, connecting the geometry of growth responses in resource space to the excitation and relaxation of collective eigenmodes. For two species, this framework yields a compact geometric criterion predicting correlation signs from the balance between competitive relaxation and shared environmental forcing. We show how heterogeneity in mean inflows, fluctuation amplitudes, and resource preferences shapes this balance, and identify conditions under which relaxation and forcing share a common modal basis, decoupling collective modes. Purely competitive communities can exhibit positive correlations when shared environmental forcing dominates. In a symmetric example with private and shared resources, correlation magnitudes decay with preference distance, qualitatively consistent with empirical patterns of decay with ecological or phylogenetic distance. This mechanism also extends to multispecies communities with a structured resource-guild architecture, where shared fluctuations can drive coherent collective responses. Our results provide a mechanistic basis for interpreting microbial abundance correlations and show how environmental variability can confound interaction inference. Positive co-abundance alone does not establish mutualism or commensalism.",
+      "published": "2026-12-01T13:04:28Z",
+      "updated": "2026-12-01T13:04:28Z",
+      "categories": [
+        "q-bio.PE",
+        "cond-mat.stat-mech"
+      ],
+      "abstractURL": "https://arxiv.org/abs/2612.01748v1",
+      "pdfURL": "https://arxiv.org/pdf/2612.01748v1",
       "score": 0.0
     }
   ]
